@@ -1,0 +1,16 @@
+CREDITS
+=======
+
+Original skill: video-editor
+Author: awesome-muse-skills contributors
+Author/project page: https://github.com/aicodedecode/awesome-muse-skills
+Copy used (awesome-muse-skills): https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/video-editor
+License: MIT (full text in the LICENSE file)
+
+WHAT WE CHANGED
+- SKILL.md: English version of the adaptation originally made into Brazilian Portuguese, with localized examples. The method is the original's.
+- SKILL-original.md: the original text, unchanged.
+- HOW-TO-USE.md: new guide, written by us.
+
+Adaptation and guide: Matheus Celtic, https://matheusceltic.com/muse/skills/como-editar-video-com-ia/ (04/12/2026).
+This adaptation follows the same license as the original.
