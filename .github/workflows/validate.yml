@@ -1,5 +1,8 @@
 name: Validate skills
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -14,3 +17,63 @@ jobs:
           python-version: '3.12'
       - run: python scripts/catalog.py --check
       - run: python -m unittest discover -s tests -v
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
+      - uses: actions/upload-artifact@v7
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: pages-site
+          path: site/dist
+          if-no-files-found: error
+          retention-days: 3
+  deploy:
+    needs: [check, build]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: pages-production
+      url: https://skills.bellussi.dev
+    concurrency:
+      group: pages-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: pages-site
+          path: dist
+      - name: Install the deployment CLI
+        run: npm install --prefix "$RUNNER_TEMP/pages" --no-audit --no-fund wrangler@4.176.0
+      - name: Skip stale revisions
+        id: head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$latest" = "$GITHUB_SHA" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish static assets
+        if: steps.head.outputs.current == 'true'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          "$RUNNER_TEMP/pages/node_modules/.bin/wrangler" pages deploy dist \
+            --project-name bellussi-skills --branch main --commit-hash "$GITHUB_SHA"
