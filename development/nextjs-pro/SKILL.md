@@ -103,3 +103,9 @@ export default async function OrdersPage({ searchParams }) {
   every input server-side; authorize every mutation (the action runs with server privileges).
 - **Middleware bloat.** Business logic, DB queries, and heavy computation in middleware —
   it runs on every request at the edge. Keep it to routing/auth decisions.
+
+## Practice case
+
+> A dashboard exposes a private configuration value to the browser.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

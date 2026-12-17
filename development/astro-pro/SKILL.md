@@ -87,3 +87,9 @@ Static content, tabs via <details>, etc.      → no directive (pure HTML/CSS)
   rendering. Zod schemas on collections catch this at build time — use them from day one.
 - **Treating Astro like Next.js.** Reaching for SSR-everything and client-heavy patterns.
   Astro's strengths are static-first and islands — design with them, not against them.
+
+## Practice case
+
+> A static article ships JavaScript for every paragraph because it contains a poll.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

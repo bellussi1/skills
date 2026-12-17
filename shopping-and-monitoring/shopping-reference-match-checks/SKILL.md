@@ -50,3 +50,9 @@ metadata:
 - Never call an option identical in specification when any extracted attribute differs, and name the differing attribute instead.
 
 - Rank full matches inside the ceiling first, and show near options that break the spec or ceiling only when no full match exists, labeled with what they give up.
+
+## Practice case
+
+> Find the same jacket in medium for under 60. The listing shows 49.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

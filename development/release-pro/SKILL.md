@@ -94,3 +94,9 @@ Minor bug, no user impact                                 → roll forward with 
 - **Friday releases (without the maturity).** The rule isn't about Fridays — it's about whether
   your process is safe enough that the day doesn't matter. Until rollouts are automated and
   rollbacks are trivial, respect the calendar.
+
+## Practice case
+
+> A release includes a schema change and older clients still read the old field.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

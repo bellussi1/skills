@@ -83,3 +83,9 @@ When the person asks for help with social media, apply the method below: ask the
 - **A different tone from each person.** When several people post, the brand's voice shifts. A one-page tone guide with post examples prevents that.
 - **Depending on a single network.** An algorithm change or a ban takes down anyone with only one channel. Diversify.
 - **Ignoring direct messages.** DMs are customer service. Give them a response deadline and an owner.
+
+## Practice case
+
+> Schedule a launch across two channels for 9 AM.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

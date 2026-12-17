@@ -77,3 +77,9 @@ A daily briefing is a short morning conversation that sets the tone for the day.
   Briefing is orientation; planning is separate work. If the summary keeps growing into a planning session, split them — five minutes to orient, then plan separately if needed.
 - **Ignoring energy, not just time.**
   A packed calendar of low-energy admin after a late night is a different day than the same calendar when rested. Tell the assistant your energy; let it sequence accordingly.
+
+## Practice case
+
+> Summarize today when calendar access works but email does not.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

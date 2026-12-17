@@ -84,3 +84,9 @@ $radius-lg: 0.75rem;
 - **Sass variables for theming.** `$brand` can't change at runtime — dark mode needs CSS custom properties. Don't build runtime theming on build-time variables.
 - **Color functions on custom props.** `darken(var(--brand), 10%)` doesn't work — Sass can't compute on runtime values. Precompute variants or use `color-mix()` in native CSS.
 - **Unused mixins/functions.** Dead Sass still costs compile time and confusion. Delete aggressively; the module system makes dead code visible.
+
+## Practice case
+
+> A theme variable override changes unrelated components.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

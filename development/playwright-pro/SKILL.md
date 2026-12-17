@@ -84,3 +84,9 @@ from a trace beats re-running and hoping.
 - **Screenshots as assertions** — pixel comparisons are brittle across
   environments; assert structure and key visuals, not exact pixels
   (except dedicated visual-regression setups with controlled baselines).
+
+## Practice case
+
+> A save test passes locally but fails under CI latency.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -81,3 +81,9 @@ Every important task gets a block. Meetings earn their slots. Buffers absorb rea
   Twelve colors with a forgotten legend. Three to five meaningful colors max.
 - **Fake no-meeting days.**
   Declaring focus days but accepting 'just one quick sync.' Defend the boundary or delete the label.
+
+## Practice case
+
+> Two recurring meetings overlap after a daylight-saving transition.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

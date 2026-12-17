@@ -79,3 +79,9 @@ Planning deep work means: choosing the right tasks, blocking the time, designing
   Deep blocks with no scheduled shallow time means shallow tasks invade the blocks. Schedule admin/email windows too.
 - **Ignoring energy.**
   Deep blocks at 4pm for a morning person. Align with chronotype or fight biology every session.
+
+## Practice case
+
+> I have 90 minutes before a meeting and a half-finished migration plan.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

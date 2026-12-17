@@ -126,3 +126,9 @@ Before delivering:
 
 - Voice profile: build the author's way of writing from real examples. If there is no dedicated skill for it, do it inside this conversation.
 - Per-network distribution and publishing: The agent prepares drafts. The person publishes and checks.
+
+## Practice case
+
+> Turn a benchmark into a newsletter and a short post.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

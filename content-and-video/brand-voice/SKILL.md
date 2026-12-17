@@ -96,3 +96,9 @@ Use this skill before or during:
 - cold or warm messages on X, LinkedIn, Instagram, and email
 
 If another skill already has a voice-capture step, this one is the source of truth.
+
+## Practice case
+
+> Our samples say “Try again” and “Save a copy.” Rewrite “An unexpected exception has occurred.”
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

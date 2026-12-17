@@ -90,3 +90,9 @@ Mental shift: your vault is a garden, not a filing cabinet. Value compounds thro
   Weekends spent perfecting CSS instead of writing notes. Pick a readable theme in 10 minutes and move on.
 - **Never processing the inbox.**
   500 daily notes of unprocessed fleeting notes is a write-only system. The weekly review converts capture into knowledge.
+
+## Practice case
+
+> Two notes share the same filename in different folders.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

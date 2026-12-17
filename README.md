@@ -4,7 +4,18 @@ Reusable English playbooks for AI agents. Browse by [category](#index) or [tag](
 
 ## How to use
 
-Copy the selected folder into your agent's skills directory. Read SKILL.md for the workflow. Some folders preserve upstream material for attribution and comparison. The original files and Muse guides are historical references.
+List the available skills with the Vercel CLI, then select one by name.
+
+```sh
+npx skills add bellussi1/skills --list
+npx skills add bellussi1/skills --skill project-handoff
+```
+
+For manual installation, copy the entire selected skill folder to your agent's discovery directory, such as `~/.agents/skills/` or `~/.claude/skills/`. Preserve relative paths. Check the installed agent's discovery settings and start a fresh session.
+
+Try [project handoff](development/project-handoff/SKILL.md) with a stale status note, [spreadsheet analysis](productivity-and-knowledge/spreadsheet-analysis/SKILL.md) with a malformed CSV or [motion design](design/motion-design/SKILL.md) with an interrupted transition. Each folder includes a worked example and a failure case. Optional scripts document their limits in the corresponding skill.
+
+See [Contributing](CONTRIBUTING.md) for the authoring template, review procedure and automated checks.
 
 ## Tag standard
 
@@ -19,9 +30,9 @@ metadata:
 ---
 ```
 
-- Choose the category from development, content-and-video, seo-marketing, career, productivity or shopping-monitoring.
+- Choose the category from design, ai-and-agents, development, content-and-video, seo-marketing, career, productivity or shopping-monitoring.
 - Reuse the [existing vocabulary](TAGS.md) before adding a term. Use seo and interview-prep consistently.
-- Suggested GitHub topics include ai-agents, skill-creation and the six category tags.
+- Suggested GitHub topics include ai-agents, skill-creation and the eight category tags.
 
 ## Maintenance
 
@@ -29,33 +40,56 @@ Use Python 3.10 or later. Run `python scripts/catalog.py` after edits to regener
 
 ## Index
 
-### Development (23)
+### Design (4)
+
+- [frontend-design](design/frontend-design/SKILL.md) — Use when asked to design a new interface or a substantial screen from a product brief.
+- [image-generation](design/image-generation/SKILL.md) — Use when asked to create an original image brief, generate visual variants or refine a supplied image while preserving specified details.
+- [motion-design](design/motion-design/SKILL.md) — Use when asked to plan or implement interface motion that explains a transition or preserves spatial context.
+- [ui-humanizer](design/ui-humanizer/SKILL.md) — Use when asked to review an existing interface for generic styling, confusing hierarchy and unnecessary friction.
+
+### AI and Agents (3)
+
+- [context-management](ai-and-agents/context-management/SKILL.md) — Use when asked to condense a long working session or reduce repeated context while retaining decisions and evidence.
+- [implementation-planning](ai-and-agents/implementation-planning/SKILL.md) — Use when asked to turn an approved outcome into an implementation plan with dependencies and acceptance checks.
+- [multi-agent-coordination](ai-and-agents/multi-agent-coordination/SKILL.md) — Use when asked to coordinate explicitly requested parallel work with clear ownership and integration checks.
+
+### Development (33)
 
 - [accessibility-design-checker](development/accessibility-design-checker/SKILL.md) — Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.
 - [angular-pro](development/angular-pro/SKILL.md) — Idiomatic Angular: standalone components, signals, RxJS patterns, DI, and enterprise structure. Use when writing, reviewing, or structuring Angular applications.
+- [architecture-review](development/architecture-review/SKILL.md) — Use when asked to evaluate module boundaries and dependencies before a refactor or architecture decision.
 - [astro-pro](development/astro-pro/SKILL.md) — Idiomatic Astro: islands architecture, content collections, SSR/SSG choices, and performance-first builds. Use when writing, reviewing, or structuring Astro sites.
+- [changelog-generator](development/changelog-generator/SKILL.md) — Use when asked to turn a Git revision range into release notes organized by user-visible impact.
 - [cloudflare-pro](development/cloudflare-pro/SKILL.md) — Cloudflare guidance — DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning.
 - [code-review-pro](development/code-review-pro/SKILL.md) — Professional code review craft: review strategy, feedback that lands, reviewer efficiency, and team review culture. Use when reviewing code or improving a team's review process.
 - [debugging-pro](development/debugging-pro/SKILL.md) — Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident.
 - [docker-pro](development/docker-pro/SKILL.md) — Docker guidance — Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security.
 - [epub-pro](development/epub-pro/SKILL.md) — EPUB ebook creation and processing — structure, metadata, validation — use when generating or parsing ebooks.
 - [git-pro](development/git-pro/SKILL.md) — Advanced Git — rebasing, history surgery, bisecting, and recovery — use when Git gets complicated or things go wrong.
+- [git-worktrees](development/git-worktrees/SKILL.md) — Use when asked to isolate independent local changes or compare branches without disrupting current edits.
 - [github-actions-pro](development/github-actions-pro/SKILL.md) — GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD.
+- [github-ci-troubleshooting](development/github-ci-troubleshooting/SKILL.md) — Use when asked to diagnose a failed GitHub Actions run and reproduce the failing job locally where possible.
 - [latex-pro](development/latex-pro/SKILL.md) — LaTeX authoring and automation — documents, templates, and programmatic generation — use for academic papers, reports, and math-heavy docs.
 - [nextjs-pro](development/nextjs-pro/SKILL.md) — Idiomatic Next.js: App Router, Server Components, data fetching/caching, and production deployment. Use when writing, reviewing, or structuring Next.js applications.
 - [ollama-local](development/ollama-local/SKILL.md) — Run LLMs locally — model selection, setup, quantization choices, API usage, and practical local workflows. Use when you want private, offline, or cost-free model inference on your own machine.
 - [playwright-pro](development/playwright-pro/SKILL.md) — Browser automation with Playwright — reliable selectors, waits, and test patterns — use for E2E testing and scripted browsing.
 - [project-handoff](development/project-handoff/SKILL.md) — Resume work in an unfamiliar repository or prepare a concise handoff between sessions or agents.
+- [project-onboarding](development/project-onboarding/SKILL.md) — Use when asked to map an unfamiliar codebase before the first change or prepare a contributor's first-run guide.
+- [pull-request-feedback](development/pull-request-feedback/SKILL.md) — Use when asked to triage and address reviewer comments on a specific pull request.
 - [react-pro](development/react-pro/SKILL.md) — Write professional React: hooks discipline, composition, performance, error boundaries, and modern patterns. Use for any React development beyond basics.
 - [release-pro](development/release-pro/SKILL.md) — Run reliable releases: versioning, branching, checklists, staged rollouts, and rollback plans. Use when cutting releases or designing a release process.
 - [rxjs-pro](development/rxjs-pro/SKILL.md) — Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use for event streams, async orchestration, and complex data flows.
 - [sass-pro](development/sass-pro/SKILL.md) — Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when styling with Sass in any project.
 - [supabase-access-review](development/supabase-access-review/SKILL.md) — Review Supabase row-level security policies against expected data access, or design regression tests for tenant isolation.
 - [tailwind-pro](development/tailwind-pro/SKILL.md) — Professional Tailwind CSS: utility-first workflow, design tokens, component extraction, and maintainable styling. Use when writing, reviewing, or structuring Tailwind-based UIs.
+- [test-driven-development](development/test-driven-development/SKILL.md) — Use when asked to implement a behavior change through a focused failing test, minimal fix and refactor.
 - [testing-pro](development/testing-pro/SKILL.md) — Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writing tests, designing test suites, or improving testing practice.
 - [typescript-pro](development/typescript-pro/SKILL.md) — Idiomatic TypeScript: strict typing, generics, discriminated unions, project setup, and type-driven design. Use when writing or reviewing TypeScript, or configuring TS projects.
+- [verification-before-completion](development/verification-before-completion/SKILL.md) — Use when asked to check whether a requested change is ready to report as complete or ready to merge.
+- [web-research-and-extraction](development/web-research-and-extraction/SKILL.md) — Use when asked to collect structured public information from multiple pages with reproducible provenance.
+- [windows-development](development/windows-development/SKILL.md) — Use when asked to reproduce a development workflow on Windows or adapt commands across Windows shells.
 
-### Content and Video (11)
+### Content and Video (12)
 
 - [animated-curiosity-shorts](content-and-video/animated-curiosity-shorts/SKILL.md) — Plan a short animated explainer around one verifiable fact, from narration and shot timing to caption review.
 - [article-writing](content-and-video/article-writing/SKILL.md) — Write articles, guides, blog posts, tutorials, and newsletters with a distinctive voice, clear structure, and evidence, without sounding like AI-generated text. Use when someone wants a polished long-form piece with a consistent voice.
@@ -66,6 +100,7 @@ Use Python 3.10 or later. Run `python scripts/catalog.py` after edits to regener
 - [social-media-designer](content-and-video/social-media-designer/SKILL.md) — Create posts, carousels, stories, and reel covers that make people stop scrolling, with per-network sizes, a strong hook, and a consistent visual identity. Use when someone asks for an idea, a slide outline, or a review of visual content for social media.
 - [social-media-manager](content-and-video/social-media-manager/SKILL.md) — Plan, create, and manage a social media presence: posting calendar, platform selection, engagement, crisis handling, and results reporting. Use when launching or reorganizing a brand's social channels, building the month's calendar, or fixing stalled engagement.
 - [subtitle-pro](content-and-video/subtitle-pro/SKILL.md) — Create video subtitles and closed captions with accurate text, comfortable reading time, SRT or VTT format, and a final review. Use when someone asks to subtitle a video, fix automatic captions, or prepare a subtitle file.
+- [technical-writing](content-and-video/technical-writing/SKILL.md) — Use when asked to write or revise a technical guide, API explanation or migration note for a defined reader.
 - [translation-pro](content-and-video/translation-pro/SKILL.md) — Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms.
 - [video-editor](content-and-video/video-editor/SKILL.md) — Plan and guide video editing with story structure, pacing, cuts, sound, and color. Use when someone asks for help editing a YouTube, Reels, Shorts, or TikTok video, or a promotional video.
 
@@ -89,7 +124,7 @@ Use Python 3.10 or later. Run `python scripts/catalog.py` after edits to regener
 - [salary-negotiator](career/salary-negotiator/SKILL.md) — Prepare for and run salary and compensation-package negotiations, with market research, ready-to-send messages, and a counteroffer strategy. Use when the user receives an offer, wants a raise, or is asked about salary expectations.
 - [technical-interview-prep](career/technical-interview-prep/SKILL.md) — Prepare for coding interviews with DSA patterns, timed practice, and communication coaching.
 
-### Productivity and Knowledge (13)
+### Productivity and Knowledge (14)
 
 - [calendar-pro](productivity-and-knowledge/calendar-pro/SKILL.md) — Run your calendar like a pro: timeboxing, calendar layering, meeting hygiene, buffer design, and weekly planning rituals. Use when your schedule feels chaotic or your calendar controls you instead of the reverse.
 - [daily-briefing](productivity-and-knowledge/daily-briefing/SKILL.md) — Build a morning briefing ritual: overnight priorities, today's calendar, weather-aware planning, and top 3 focus items as a concise chat summary.
@@ -103,6 +138,7 @@ Use Python 3.10 or later. Run `python scripts/catalog.py` after edits to regener
 - [prompt-engineer](productivity-and-knowledge/prompt-engineer/SKILL.md) — Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production.
 - [second-brain](productivity-and-knowledge/second-brain/SKILL.md) — Build a second brain — a trusted external system for capturing, organizing, and refinding everything you learn and need. Use when knowledge is scattered or you want ideas to compound over time.
 - [skill-creator](productivity-and-knowledge/skill-creator/SKILL.md) — Design and author high-quality agent skills: scoping, frontmatter, structure, safety review, and validation. Use when creating a new reusable skill from scratch or refining a draft into publishable form.
+- [spreadsheet-analysis](productivity-and-knowledge/spreadsheet-analysis/SKILL.md) — Use when asked to audit a workbook or summarize tabular data with traceable calculations.
 - [weekly-review](productivity-and-knowledge/weekly-review/SKILL.md) — Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.
 
 ### Shopping and Monitoring (2)

@@ -80,3 +80,13 @@ with EpubCheck; it's the industry gatekeeper for distribution channels.
   before production.
 - **Hardcoded font sizes in px** — ignore user preferences and break
   accessibility; use relative units (em/%) and let readers control base size.
+
+## Practice case
+
+> A chapter is in the archive but missing from reading order.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+## Local reading-order check
+
+Run `python scripts/check_spine.py book.epub` from this folder on a trusted local copy with Python 3.10+. The [checker](scripts/check_spine.py) resolves the first package and checks its spine targets without extraction. A nonzero exit requires investigation. It assumes ordinary relative paths and metadata files up to 2 MB. Use a full EPUB validator for navigation, accessibility, markup and conformance.

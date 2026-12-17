@@ -58,3 +58,9 @@ When the user asks for help landing a job, ask first: target role, level, compan
 - **Ignoring the hidden market.** Many roles are filled before they are posted. If all your effort goes to job boards, you fish where everyone fishes.
 - **No discipline while employed.** "I will do it after work" without a scheduled time means it does not happen. A calendar block, or it does not exist.
 - **Taking the "no" personally.** A "no" is usually fit, timing, or budget, not your worth. Understand what happened, adjust, and move on. The funnel needs volume and good role selection, not perfection.
+
+## Practice case
+
+> I have four hours a week and need a remote role in my time zone.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

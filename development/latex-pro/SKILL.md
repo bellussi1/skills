@@ -79,3 +79,9 @@ data — unescaped input is the #1 generation bug.
   conflicts; load what you use, in documented order.
 - **Committing build artifacts** (`.aux`, `.log`, `.pdf`) — `.gitignore` them;
   only sources and the build recipe belong in version control.
+
+## Practice case
+
+> A figure reference renders as question marks.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

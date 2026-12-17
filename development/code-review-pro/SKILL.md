@@ -92,3 +92,15 @@ nit: `usr` → `user` for consistency with the rest of the file.
   Specific, actionable, kind — all three, every comment.
 - **Review as gatekeeping.** Using reviews to assert seniority or block approaches you dislike.
   Reviews serve the codebase and the author — check your ego at the diff.
+
+## Additional checks
+
+Order findings by impact and likelihood. For each, provide a file and line, triggering input, observed or inferred consequence and smallest regression check. Separate blocking defects from questions. If no defects surface, report the paths reviewed and remaining test gaps.
+
+## Practice case
+
+> A change removes a tenant filter from a shared query.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

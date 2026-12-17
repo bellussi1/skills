@@ -68,3 +68,9 @@ How to apply: the person describes what they want (file, format, where it will b
 - **Forgetting `faststart` on the web.** Without `-movflags +faststart`, the MP4 has to download fully before it plays. Always include it for web delivery.
 - **Overwriting the originals.** Converting in place, or using `-y` in a loop over the source folder. Write output to another folder, check it, and only then clean up.
 - **Ignoring the pixel format.** Some players choke on `yuv444p`, which x264 can produce from certain inputs. Add `-pix_fmt yuv420p` for maximum compatibility.
+
+## Practice case
+
+> Extract a five-second preview starting at second 12 from a video that may lack audio.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

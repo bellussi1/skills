@@ -78,3 +78,9 @@ Text meant to go on the artwork must be short. Anything long goes in the caption
   Every post in a different style because there is no template system. Followers should recognize the content before reading the profile name.
 - **Chasing every trend.**
   Jumping into every meme format without checking whether it fits the brand. A trend is a vehicle: only take the ones heading your way.
+
+## Practice case
+
+> Adapt a wide product comparison for a square feed.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

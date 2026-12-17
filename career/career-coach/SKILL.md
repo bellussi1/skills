@@ -108,3 +108,9 @@ activity metrics.
   advocates. Every plan
   should include building relationships with people who influence the user's
 trajectory.
+
+## Practice case
+
+> I want to lead but have never managed. Should I leave engineering?
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -111,3 +111,9 @@ creation beats daily
   want staff-engineer
   roles can confuse hiring managers. Align the brand with the opportunities you
 actually want.
+
+## Practice case
+
+> Position a developer moving from UI work to platform engineering.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

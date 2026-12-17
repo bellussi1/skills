@@ -13,3 +13,11 @@ metadata:
 4. Group identical file hashes separately from probable edition matches. A shared title and author with different translators is a review case. Never merge on title alone.
 5. Return a change table with record ID, field, original value, candidate value, evidence and verdict. Reconcile input counts against unchanged, proposed and unresolved records.
 6. Keep the original files untouched during review. Before an authorized import, test a small copy and verify that covers, identifiers and series order survive a round trip.
+
+## Practice case
+
+> Two books share a title and author but have different translators.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

@@ -102,3 +102,9 @@ trajectory.
 - **Forgetting the attachment basics.** PDF named
   "FirstName-LastName-Cover-Letter.pdf", and if
   pasted into a form, strip formatting that breaks in plain text.
+
+## Practice case
+
+> The job asks for mentoring. I wrote onboarding notes and paired with two hires.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

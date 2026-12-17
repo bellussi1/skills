@@ -7,6 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = {
+    "design": ("Design", "design"),
+    "ai-and-agents": ("AI and Agents", "ai-and-agents"),
     "development": ("Development", "development"),
     "content-and-video": ("Content and Video", "content-and-video"),
     "seo-and-marketing": ("SEO and Marketing", "seo-marketing"),
@@ -35,6 +37,18 @@ def read_skill(path):
             or tags != [category] + sorted(set(tags) - {category})
             or not all(re.fullmatch(SLUG, tag) for tag in tags)):
         raise ValueError(f"Invalid tags in {path}: {tags}")
+    example = path.parent / "references/example.md"
+    if "(references/example.md)" not in body or not example.is_file():
+        raise ValueError(f"Missing linked example in {path}")
+    notes = example.read_text(encoding="utf8")
+    if not all(section in notes for section in ("## Request", "## Expected approach", "## Failure to catch")):
+        raise ValueError(f"Incomplete example in {path}")
+    if (path.parent / "CREDITS.txt").exists() and not (path.parent / "LICENSE").is_file():
+        raise ValueError(f"Missing upstream license in {path}")
+    for url in re.findall(r"\]\(((?:references|assets|scripts)/[^)]+)\)", body):
+        target = (path.parent / url).resolve()
+        if not target.is_relative_to(path.parent.resolve()) or not target.is_file():
+            raise ValueError(f"Invalid resource {url} in {path}")
     return name, description, tags
 
 

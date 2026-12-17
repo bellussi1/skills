@@ -66,3 +66,9 @@ Direct answer first, context after. One question per section.
 - **Ignoring the human reader.** Optimizing purely for extraction produces robotic content humans bounce from — and engagement signals still matter.
 - **No measurement.** "We do GEO" without a prompt benchmark is vibes. Sample fixed prompts, record citations, track over time.
 - **Forgetting freshness.** A 2022-dated page answering a 2026 question won't be cited. Review and re-date high-value pages on a schedule.
+
+## Practice case
+
+> Make a support answer easy to quote accurately.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -89,3 +89,9 @@ AI quality drifts as teams and topics change — QA keeps it sharp.
 - **Ignoring accuracy limits.** Treating AI transcripts as verbatim records for disputes or compliance. They are aids, not evidence — verify critical quotes against recordings.
 - **Privacy afterthoughts.** Recording without clear consent policies. One privacy incident undoes all productivity gains — get legal and HR aligned first.
 - **Replacing human judgment.** Auto-filing AI action items without review. AI suggests; humans commit — especially for client-facing promises.
+
+## Practice case
+
+> A transcript says “Maybe Jordan can ship Friday.”
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

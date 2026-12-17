@@ -84,3 +84,9 @@ Quality over quantity — one authoritative link beats fifty directory submissio
 - **Neglecting Bing and alternatives.** Google dominates, but Bing powers significant enterprise and voice search. Basic optimization covers both — do not ignore it entirely.
 - **Ignoring Search Console.** Flying blind on indexation, queries, and penalties. Weekly Search Console reviews catch problems early.
 - **Thin content at scale.** Programmatic pages with no unique value. Every indexed page must earn its place — noindex or improve the rest.
+
+## Practice case
+
+> Two pages compete for the same query.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

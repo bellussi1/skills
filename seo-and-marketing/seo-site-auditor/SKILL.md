@@ -68,3 +68,9 @@ Check: 200s where expected, no redirect chains (>2 hops), noindex only where int
 - **Ignoring Search Console.** The only source of truth for how Google sees your site. Check coverage, enhancements, and manual actions regularly.
 - **Migration without redirects.** Relaunching with new URLs and no 301 map = traffic cliff. Map every old URL → new (or closest equivalent) before launch.
 - **Keyword stuffing.** 2010 called. Write for the query's intent; use the keyword naturally in title/H1/early body.
+
+## Practice case
+
+> A product page is missing from search.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

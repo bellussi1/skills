@@ -76,3 +76,15 @@ case. The regression set protects you.
 it. Track tokens per call.
 - **One-and-done audits**: prompts rot as models and data change. Schedule re-validation, don't 
 assume permanence.
+
+## Additional checks
+
+Build a small evaluation set covering a typical input, a missing field and an instruction embedded in data. Keep these inputs fixed while changing the prompt. Compare grounded fields, output validity and unnecessary clarification requests. Preserve the original if the revision regresses a critical case.
+
+## Practice case
+
+> Make a prompt for extracting invoices with missing dates.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

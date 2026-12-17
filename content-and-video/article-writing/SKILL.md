@@ -81,3 +81,9 @@ Before delivering, check:
 - The voice matches the examples given or the agreed voice profile
 - Every section adds something new
 - The formatting fits the medium where the text will run (blog, newsletter, Instagram, LinkedIn)
+
+## Practice case
+
+> Turn three customer interviews into an article on onboarding friction.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

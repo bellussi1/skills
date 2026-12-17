@@ -81,3 +81,9 @@ When the user asks to practice an interview:
   Improvising behavioral answers produces vague responses. The story bank is the preparation that pays off most.
 - **Skipping the debrief.**
   After a real interview, take stock within 24 hours: what worked, what did not, what to change. Memory fades fast.
+
+## Practice case
+
+> I fixed a late release by working harder. Practice a follow-up with me.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

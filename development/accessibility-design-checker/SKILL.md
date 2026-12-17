@@ -83,3 +83,9 @@ checklist for designs: color contrast, typography, touch targets, focus states, 
 - **Treating the checklist as the ceiling.** WCAG is the floor. Real accessibility includes
   testing with actual assistive technology users — automated checks and audits catch maybe 40% of
   real barriers.
+
+## Practice case
+
+> A modal opens but Tab reaches the page behind it.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

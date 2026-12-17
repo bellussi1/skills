@@ -88,3 +88,15 @@ Skill quality checklist:
   your own knowledge; if adapting, credit the source and respect its license.
 - **Set-and-forget.** Skills rot as tools change. Note the date or tool versions the skill was
   written against, and revisit when the ecosystem moves.
+
+## Additional checks
+
+Test discovery separately from execution. Try a direct request, a paraphrase and a neighboring task that should select another skill. Then run a fresh session with only the fixture and instructions. Withhold the worked answer, inspect the actual artifact and record unmet criteria.
+
+## Practice case
+
+> Create a skill for reconciling duplicate catalog records.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

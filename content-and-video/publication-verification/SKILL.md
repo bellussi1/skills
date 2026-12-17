@@ -38,3 +38,11 @@ metadata:
 - Write without numbers when production cannot be checked in the same session, and add the numbers after a fresh check.
 - Ask the user to choose between conflicting calendar and draft topics, instead of choosing silently.
 - Keep a short verification note per draft, so the next one starts from a checked state, not from a remembered number.
+
+## Practice case
+
+> A draft says 500 items, production shows 492 and the dashboard shows 506.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

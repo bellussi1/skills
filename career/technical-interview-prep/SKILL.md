@@ -112,3 +112,9 @@ change?
   asked almost every time.
   Practice stating Big-O confidently for every solution, including tradeoffs of
 alternatives.
+
+## Practice case
+
+> Mock interview me on finding two distinct indices whose values sum to a target.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

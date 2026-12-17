@@ -115,3 +115,9 @@ One line on what the audit found and what was delivered, and the suggestion for 
 ## Mistakes that hurt the site
 
 Remind the user: blocking bots unintentionally, hiding content behind JavaScript, changing address without redirects, leaving a different phone number or hours in each place, and copying competitor text. All of them drag down trust from search engines and AIs in the site.
+
+## Practice case
+
+> Track whether answers cite our documentation.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

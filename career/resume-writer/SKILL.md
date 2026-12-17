@@ -84,3 +84,9 @@ When the user asks for help with a resume:
   "Seeking a challenging opportunity to apply my knowledge" wastes the best space on the page. Delete it.
 - **Forgetting the posting.**
   A resume built without the posting in hand is decoration. Always start from a real target.
+
+## Practice case
+
+> I maintained CI and fixed flaky tests. I have no metrics.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

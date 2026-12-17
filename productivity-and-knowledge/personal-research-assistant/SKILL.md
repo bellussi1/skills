@@ -61,3 +61,9 @@ Talk between rounds. New questions will come up ("wait, what about this brand?")
 - **Confusing confidence with correctness.** A fluent, detailed answer can still be wrong. Detail is style, not proof. Look for named sources.
 - **Researching forever.** Set a deadline: "I'll decide by Friday." Research yields less and less: once the main trade-offs are clear, reading more only generates anxiety.
 - **Acting on a health or money claim without a professional.** General information helps you understand the options, but it does not replace a doctor or a qualified finance professional for decisions that affect your body or your money. It is educational information, not professional advice.
+
+## Practice case
+
+> Two reports disagree on a growth rate.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

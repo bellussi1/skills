@@ -77,3 +77,9 @@ When the person pastes the transcript (or the spoken text) and asks for subtitle
   Burned-in subtitles hidden by the controls or the profile. Know each platform's safe area.
 - **Forgetting accessibility.**
   Speech only, no sound descriptions, small low-contrast text. If the goal is accessibility, do full closed captions.
+
+## Practice case
+
+> Caption a two-speaker clip where the second voice interrupts the first.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -104,3 +104,9 @@ function render(st: State): string {
   unions/intersections, `interface` for object shapes meant to be extended/implemented — then move on.
 - **Not leveraging inference.** Annotating everything (`const x: string = "hi"`) adds noise without
   safety. Annotate boundaries (function signatures, exports); let inference handle locals.
+
+## Practice case
+
+> An API sometimes returns null in a required field.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

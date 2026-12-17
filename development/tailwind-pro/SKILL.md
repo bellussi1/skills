@@ -96,3 +96,9 @@ function Button({ variant = "primary", size = "md", className = "", ...props }) 
   instead of fixing specificity properly. Occasional use is fine; systemic use signals a layering problem.
 - **Ignoring the build.** Not configuring content paths (huge CSS in v3) or misunderstanding v4's
   automatic detection — know how your version decides what to include, and verify output size.
+
+## Practice case
+
+> Dynamic status colors disappear in production.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

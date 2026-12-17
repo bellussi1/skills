@@ -95,3 +95,9 @@ The AI does not read your inbox. When the person pastes messages or describes th
   Starting with other people's priorities guarantees a reactive day. Your plan first, then email.
 - **Folders as procrastination.**
   Elaborate folder trees where email goes to be forgotten. Archive and search usually works better.
+
+## Practice case
+
+> An invoice thread requests a change of payment destination.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

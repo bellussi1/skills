@@ -13,3 +13,11 @@ metadata:
 4. Read the script aloud and retime shots to the actual recording. Cut secondary claims before speeding up narration. Preserve object scale, lighting and screen direction across cuts.
 5. Check caption timing, line breaks and overlay clearance on a phone-sized preview. Watch once muted and listen once without images. Both passes should convey the answer.
 6. Deliver the script, shot list, source links and outstanding rights or production checks. Distinguish a plan from an exported video. Get explicit approval before paid generation or publication.
+
+## Practice case
+
+> Make a 12-second clip explaining why a spoon looks bent in water.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

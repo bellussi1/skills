@@ -84,3 +84,9 @@ review dramatically easier.
   start for binaries, and migrate early if missed.
 - **Bisecting with a flaky test** — non-deterministic tests send bisect to
   the wrong commit; ensure the repro is reliable before automating.
+
+## Practice case
+
+> Find which commit broke a deterministic parser test.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

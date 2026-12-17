@@ -1,0 +1,20 @@
+---
+name: example-task
+description: "Use when a specific input needs a defined, verifiable result."
+metadata:
+  tags: "development quality testing"
+---
+
+# Example task
+
+Describe the inputs, prerequisites and task boundary.
+
+## Procedure
+
+1. Inspect the supplied evidence.
+2. Specify the decision and the action for each outcome.
+3. Return an artifact and verify an observable property.
+
+## Practice case
+
+Link the [worked example](references/example.md) and explain when to consult it.

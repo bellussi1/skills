@@ -90,3 +90,15 @@ Heisenbug        → more logging changes timing: use tracing/external observati
   repro you can't distinguish fixed from hidden.
 - **Skipping the regression test.** The same bug returns in six months because nothing pins the
   fix. Every debugged bug earns a test that fails without the fix.
+
+## Additional checks
+
+Write a prediction and a falsifier for each hypothesis. Change one variable and save the smallest reproducer. Confirm the fix against the original trigger and a nearby control. Restore temporary instrumentation and report any intermittent behavior still unexplained.
+
+## Practice case
+
+> A test fails only after another suite runs.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

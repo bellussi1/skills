@@ -49,3 +49,9 @@ Editing is where raw material becomes a story: the selection, order, and pacing 
 - **Neglecting audio.** Great images with clipped, echoing, or uneven sound. Fix the audio before adding any effect.
 - **No B-roll discipline.** One person talking to the camera for 10 straight minutes. B-roll covers cuts, illustrates points, and renews attention: plan it during the shoot, not only in the edit.
 - **Skipping the fresh-eyes review.** Editing for so long you can't see it anymore. Someone who hasn't seen the video spots the slow parts and the confusing parts you no longer see.
+
+## Practice case
+
+> Cut a 45-second demo to 15 seconds without losing the outcome.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

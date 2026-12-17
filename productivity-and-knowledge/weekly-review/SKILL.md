@@ -79,3 +79,9 @@ With it, you start each week clear: everything captured, everything current, nex
   Scheduling when you're exhausted or always interrupted. Pick a reliably quiet slot and protect it.
 - **Solo without horizons.**
   Only reviewing tasks, never goals. The higher-horizon sweep is what keeps the task list pointed the right direction.
+
+## Practice case
+
+> Three tasks have rolled over twice.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

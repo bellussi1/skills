@@ -98,3 +98,9 @@ The common failure mode is treating Dockerfiles as an afterthought: bloated imag
 - **Ignoring scans** — CVEs accumulating in base images; scan in CI and rebuild regularly.
 - **Bind mounts in production** — host-path coupling; use named volumes or object storage.
 - **No resource limits** — one container starving the host; set memory/CPU limits.
+
+## Practice case
+
+> An app in one container cannot reach a database at localhost in another.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

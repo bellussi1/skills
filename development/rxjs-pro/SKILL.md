@@ -81,3 +81,9 @@ Or just use the `async` pipe in templates — no manual subscription at all.
 - **`combineLatest` needs all to emit.** It waits for every source's first emission — a never-emitting source stalls the whole combination. Seed with `startWith` or use `BehaviorSubject`.
 - **Hot vs cold confusion.** Subscribing twice to a cold HTTP observable fires two requests. `shareReplay` when you want one execution, many observers.
 - **Over-engineering.** Simple one-shot async doesn't need streams. Promises/async-await for single values; RxJS for streams, cancellation, and composition.
+
+## Practice case
+
+> A search input stops responding after one failed request.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

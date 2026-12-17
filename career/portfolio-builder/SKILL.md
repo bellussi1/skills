@@ -108,3 +108,9 @@ your role.
 - **Never updating.** A portfolio frozen in 2022 signals stagnation. Add new
   work quarterly;
   retire anything older than your current skill level.
+
+## Practice case
+
+> I have six tutorial clones and one original tool that imports CSV files.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

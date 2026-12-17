@@ -91,3 +91,9 @@ The failure modes are well known: slow workflows from missing caches, insecure p
 - **Minutes sprawl** — unoptimized matrices and missing caches; measure and trim.
 - **Artifacts as storage** — relying on artifact retention for releases; publish to a registry instead.
 - **Monolithic workflow files** — thousand-line YAML; split into reusable workflows and composite actions.
+
+## Practice case
+
+> A deployment job runs on pull requests.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

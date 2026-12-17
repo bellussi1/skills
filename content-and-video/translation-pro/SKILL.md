@@ -81,3 +81,9 @@ Track quality scores per vendor; manage the supply chain actively.
 - **One translator per language.** No redundancy or review. Every language needs primary + reviewer minimum.
 - **Machine-only for brand content.** Raw MT on marketing copy. Brand voice needs humans — MTPE minimum for customer-facing content.
 - **Ignoring right-to-left.** Layouts breaking in Arabic/Hebrew. Design RTL from the start — retrofitting is expensive.
+
+## Practice case
+
+> Translate a UI string containing {count} and a product name.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

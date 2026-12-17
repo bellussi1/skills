@@ -92,3 +92,13 @@ Test quality checklist:
   edge cases. Every feature earns failure-case tests.
 - **Coverage as a target.** 100% mandates produce tests of getters while critical paths go
   untested. Coverage finds untested *areas*; judgment decides what matters.
+
+## Additional checks
+
+Assign each failure mode to the cheapest reliable boundary. Exercise pure calculations with table-driven tests, persistence with isolated fixtures and only the critical cross-system path in a browser. Intentionally break a representative invariant in a disposable copy and verify that the related test detects it.
+
+## Practice case
+
+> A checkout rounds discounts differently in the UI and API.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -94,3 +94,9 @@ When the person asks for help organizing notes, files, or tasks:
   Completed projects sitting in Projects for years. The closing ritual keeps the active list true.
 - **Folders inside folders inside folders.**
   Projects/Areas/Resources/Clients/Website/2024/... Deep hierarchy ruins PARA's simplicity. Two levels at most.
+
+## Practice case
+
+> Where should a completed workshop and a reusable slide template go?
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

@@ -80,3 +80,9 @@ When the user asks for help with LinkedIn:
   A view with no next step is vanity. Say what you want: "open to [role] positions" or "taking consulting inquiries".
 - **A recommendations drought.**
   No recommendations in a long career gives the impression nobody would vouch for you. Even two good ones change the picture.
+
+## Practice case
+
+> I build accessible dashboards. Rewrite my generic developer headline.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

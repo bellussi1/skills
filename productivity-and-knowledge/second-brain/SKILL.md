@@ -96,3 +96,9 @@ Don't propose a complicated structure. If the person already has an app, adapt t
   Years of thinking in a closed format, with no way out. Export regularly and prefer portable formats.
 - **Accumulating without reviewing.**
   An inbox that only grows and an archive nobody opens. Without a review rhythm, the brain becomes an attic of good intentions.
+
+## Practice case
+
+> A reading highlight belongs to two active projects.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

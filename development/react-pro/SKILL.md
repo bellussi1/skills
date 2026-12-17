@@ -69,3 +69,9 @@ function UserCard({ user, onSelect }: Props) {
 - **`useMemo`/`useCallback` everywhere.** Memoization has cost; apply where profiling shows waste (expensive computes, memoized children receiving callbacks).
 - **No error boundaries.** One throwing component unmounts the whole tree. Boundaries per feature area; log to error tracking in `componentDidCatch`.
 - **Mutating state.** `state.items.push(x)` then `setState(state)` — same reference, no render. Always new references (or Immer).
+
+## Practice case
+
+> Typing into a row edits a different item after sorting.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

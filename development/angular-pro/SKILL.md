@@ -98,3 +98,13 @@ results$ = this.term$.pipe(
   OnPush + immutable updates + async pipe is the standard prescription.
 - **NgModule cargo-culting.** Creating modules for new features out of habit. Standalone is the
   default now — simpler imports, better lazy loading.
+
+## Additional checks
+
+Start at the feature route and keep component, template, styles and tests together. Prefer standalone components for new features when supported. Use computed signals for synchronous derived state and observable operators for request lifetimes. Define loading, empty, error and ready states explicitly. Exercise delayed responses and route changes in a component test.
+
+## Practice case
+
+> A product route changes from A to B and a late A response replaces B.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

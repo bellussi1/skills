@@ -20,3 +20,15 @@ metadata:
 - Next action, expected observation and any decision that blocks it.
 
 Omit credentials, local absolute paths, personal details and raw logs. Never mark a planned change as shipped.
+
+## Additional checks
+
+Run a cold-start check. A reader with only the handoff should be able to locate the change, identify the last verified revision and reproduce the next check. Mark environment-dependent commands and provide a fallback when an agent-specific tool is unavailable.
+
+## Practice case
+
+> A note says a migration shipped, but the branch contains only a draft.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

@@ -70,3 +70,9 @@ don't assume.
 - **No escalation path**: forcing everything through the local model. Hybrid local+API beats either 
 alone.
 - **Stale models**: the local ecosystem moves fast. Re-evaluate your picks periodically.
+
+## Practice case
+
+> A local model runs out of memory on long inputs.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).

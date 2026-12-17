@@ -80,3 +80,13 @@ The skill is knowing what Cloudflare should do (absorb attacks, cache static, te
 - **Page rules sprawl** — legacy overlapping rules; migrate to the ruleset engine with clear precedence.
 - **No origin monitoring** — Cloudflare healthy while the origin is down; monitor origin health independently.
 - **Rocket Loader breaking JS** — automatic optimization breaking scripts; test with it on, disable per path when needed.
+
+## Additional checks
+
+Inspect the repository’s Wrangler configuration and environment-specific binding names without printing values. Match the selected environment to its routes and storage before testing. Use local fixtures for external services and compare structured request outcomes without logging tokens. Record a rollback target before any authorized rollout.
+
+## Practice case
+
+> A Worker serves personalized results through a shared cache.
+
+For a worked example and a failure to check, see [the review notes](references/example.md).
