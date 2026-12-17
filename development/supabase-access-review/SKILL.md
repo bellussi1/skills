@@ -2,7 +2,7 @@
 name: supabase-access-review
 description: "Review Supabase application boundaries, grants and row-level security. Design regression tests for membership and tenant isolation."
 metadata:
-  tags: "development database postgresql security supabase"
+  tags: "development database security supabase"
 ---
 
 # Supabase architecture and access review

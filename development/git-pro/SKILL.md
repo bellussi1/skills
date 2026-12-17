@@ -2,7 +2,7 @@
 name: git-pro
 description: "Advanced Git — rebasing, history surgery, bisecting, and recovery — use when Git gets complicated or things go wrong."
 metadata:
-  tags: "development git version-control"
+  tags: "development git workflow"
 ---
 
 ## Overview

@@ -2,7 +2,7 @@
 name: obsidian-pro
 description: "Power-user Obsidian: plugin stack, Dataview queries, Canvas, daily-note workflows, sync, and vault architecture. Use when building a serious markdown-based knowledge system in Obsidian."
 metadata:
-  tags: "productivity knowledge-management note-taking obsidian"
+  tags: "productivity knowledge-management obsidian"
 ---
 
 # Obsidian Pro

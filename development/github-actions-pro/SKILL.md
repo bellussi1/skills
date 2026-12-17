@@ -2,7 +2,7 @@
 name: github-actions-pro
 description: "GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD."
 metadata:
-  tags: "development automation ci-cd devops github-actions"
+  tags: "development automation devops github-actions"
 ---
 
 ## Overview
@@ -91,6 +91,13 @@ The failure modes are well known: slow workflows from missing caches, insecure p
 - **Minutes sprawl** — unoptimized matrices and missing caches; measure and trim.
 - **Artifacts as storage** — relying on artifact retention for releases; publish to a registry instead.
 - **Monolithic workflow files** — thousand-line YAML; split into reusable workflows and composite actions.
+
+## Troubleshooting failing runs
+
+1. **Match the run to the exact revision.** Identify the commit SHA, trigger event, matrix row, and workflow file version. Read the first actionable failure and separate skipped dependent jobs from independent errors.
+2. **Compare against a passing baseline.** Diff runner OS, shell, runtime version, lockfile, cache keys, and token `permissions:` against the last green run.
+3. **Reproduce the smallest failing command locally.** Run the exact failing step in a clean environment or container with synthetic inputs (e.g. case-sensitive Linux path checks when developing on Windows).
+4. **Return sanitized evidence and a minimal fix.** State the failed step, root cause, minimal patch, and local verification command. Keep remote workflow reruns subject to explicit authorization, and distinguish local reproduction from remote CI confirmation.
 
 ## Practice case
 

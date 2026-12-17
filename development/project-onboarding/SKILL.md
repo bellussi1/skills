@@ -1,23 +1,27 @@
 ---
 name: project-onboarding
-description: "Use when asked to map an unfamiliar codebase before the first change or prepare a contributor's first-run guide."
+description: "Map an unfamiliar repository's architecture, runtime dependencies, test commands and local setup without modifying files."
 metadata:
-  tags: "development architecture documentation onboarding"
+  tags: "development architecture workflow"
 ---
 
-# Project Onboarding
+# Project onboarding
 
-## Establish the scope
+Build an accurate mental model of a codebase before proposing edits. Read-only inspection beats guessing.
 
-Read repository instructions, supported runtimes, manifests, lockfiles and example configuration. Identify generated areas and existing edits.
+## Inspect in order
 
-## Work through the task
+1. **Top-level contracts:** read `README.md`, `AGENTS.md` / `CLAUDE.md`, `package.json` / `pyproject.toml` / `Cargo.toml` and CI workflows (`.github/workflows/`).
+2. **Entry points and boundaries:** locate the main application entry, routing, data layer and external service clients.
+3. **Verification baseline:** identify the exact lint, typecheck, test and build commands—and run them if authorized to confirm the baseline is green.
 
-Trace one feature from entry point to storage or external service and back to its test. Identify local substitutes for external dependencies. Inspect install scripts and migration targets before execution.
+## Report what matters
 
-## Verify and deliver
-
-Record verified startup and test commands, their working directories, expected output and blockers. End with a safe first task and relevant paths.
+Return a concise map containing:
+- **Purpose and stack** (runtime, framework, package manager, deployment target).
+- **Key directories** and where state/business logic lives.
+- **How to run and verify** locally, noting any missing environment variables or services.
+- **Open risks or staleness** (e.g., docs that contradict current CI or config).
 
 ## Practice case
 

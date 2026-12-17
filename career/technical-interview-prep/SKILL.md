@@ -2,7 +2,7 @@
 name: technical-interview-prep
 description: "Prepare for coding interviews with DSA patterns, timed practice, and communication coaching."
 metadata:
-  tags: "career algorithms coding-interviews interview-prep"
+  tags: "career interview-prep job-search"
 ---
 
 ## Overview

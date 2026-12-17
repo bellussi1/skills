@@ -2,7 +2,7 @@
 name: windows-development
 description: "Diagnose Windows development and CI failures involving PowerShell, native processes, paths, executable resolution and exit codes."
 metadata:
-  tags: "development automation powershell windows"
+  tags: "development automation windows"
 ---
 
 # Windows development

@@ -2,7 +2,7 @@
 name: career-coach
 description: "Clarify career direction, set goals, and build actionable development plans through structured coaching."
 metadata:
-  tags: "career career-coaching goal-setting"
+  tags: "career job-search planning"
 ---
 
 ## Overview

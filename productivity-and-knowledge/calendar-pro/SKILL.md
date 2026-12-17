@@ -2,7 +2,7 @@
 name: calendar-pro
 description: "Run your calendar like a pro: timeboxing, calendar layering, meeting hygiene, buffer design, and weekly planning rituals. Use when your schedule feels chaotic or your calendar controls you instead of the reverse."
 metadata:
-  tags: "productivity calendar planning scheduling"
+  tags: "productivity planning workflow"
 ---
 
 # Calendar Pro

@@ -2,7 +2,7 @@
 name: portfolio-builder
 description: "Design and build a standout professional portfolio with case studies, project curation, and presentation."
 metadata:
-  tags: "career personal-branding portfolio"
+  tags: "career job-search personal-branding"
 ---
 
 ## Overview

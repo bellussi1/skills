@@ -14,7 +14,20 @@ GROUPS = {
     "seo-and-marketing": ("SEO and Marketing", "seo-marketing"),
     "career": ("Career", "career"),
     "productivity-and-knowledge": ("Productivity and Knowledge", "productivity"),
-    "shopping-and-monitoring": ("Shopping and Monitoring", "shopping-monitoring"),
+}
+ALLOWED_TAGS = {
+    "accessibility", "ai-agents", "animation", "architecture", "automation",
+    "code-review", "content-strategy", "css", "data-analysis", "database",
+    "debugging", "devops", "documentation", "frontend", "git",
+    "interview-prep", "job-search", "knowledge-management", "marketing",
+    "optimization", "performance", "personal-branding", "planning",
+    "prompt-engineering", "publishing", "quality", "research", "security",
+    "testing", "translation", "video-production", "visual-design", "workflow",
+    "writing",
+    # Primary stack / platform tags
+    "angular", "astro", "cloudflare", "docker", "epub", "github-actions",
+    "latex", "nextjs", "obsidian", "ollama", "playwright", "react", "rxjs",
+    "sass", "supabase", "tailwind", "typescript", "windows",
 }
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 
@@ -33,10 +46,13 @@ def read_skill(path):
     if not description.strip() or len(description) > 1024 or not body.strip():
         raise ValueError(f"Invalid description or empty body in {path}")
     tags = match[3].split(" ")
-    if (not 3 <= len(tags) <= 6 or tags[0] != category
+    allowed = ALLOWED_TAGS | {tag for _, tag in GROUPS.values()}
+    if (not 3 <= len(tags) <= 5 or tags[0] != category
             or tags != [category] + sorted(set(tags) - {category})
-            or not all(re.fullmatch(SLUG, tag) for tag in tags)):
+            or not all(re.fullmatch(SLUG, tag) and tag in allowed for tag in tags)):
         raise ValueError(f"Invalid tags in {path}: {tags}")
+    if category == "ai-and-agents" and "ai-agents" in tags:
+        raise ValueError(f"Redundant tag ai-agents in {path}")
     example = path.parent / "references/example.md"
     if "(references/example.md)" not in body or not example.is_file():
         raise ValueError(f"Missing linked example in {path}")

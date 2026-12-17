@@ -1,23 +1,25 @@
 ---
 name: verification-before-completion
-description: "Use when asked to check whether a requested change is ready to report as complete or ready to merge."
+description: "Verify that a requested change is genuinely complete, tested and ready to report or merge before claiming success."
 metadata:
-  tags: "development quality testing verification"
+  tags: "development code-review quality testing"
 ---
 
-# Verification Before Completion
+# Verification before completion
 
-## Establish the scope
+Never claim a task is complete, fixed or passing based on memory or partial checks. Evidence comes before assertions.
 
-Convert each acceptance criterion into observable behavior, including one failure case. Identify the exact revision and relevant outstanding edits.
+## Check every claim
 
-## Work through the task
+1. Convert each acceptance criterion into an observable check, including at least one failure or edge case.
+2. Identify the closest verification command for each claim (unit test, integration test, typecheck, lint, build or live inspection).
+3. Run the checks against the **final** working tree—never rely on a run from before your last edit.
 
-Select the closest test, build, manual observation or artifact inspection for each claim. Run against the final state and check exit status, skipped tests and artifact freshness.
+## Inspect the output
 
-## Verify and deliver
-
-Return a claim-to-evidence table with passed, failed, blocked and untested rows. Rerun affected checks after any correction.
+- Check exit codes, skipped/xfailed tests, relaxed assertions and stale build artifacts.
+- If a check was scoped (e.g., a single test file or mocked dependency), state that exact scope instead of claiming a full pass.
+- Return a claim-to-evidence table with `passed`, `failed`, `blocked` or `untested` status for every requirement.
 
 ## Practice case
 

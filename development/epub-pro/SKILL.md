@@ -2,7 +2,7 @@
 name: epub-pro
 description: "EPUB ebook creation and processing — structure, metadata, validation — use when generating or parsing ebooks."
 metadata:
-  tags: "development ebooks epub publishing"
+  tags: "development epub publishing"
 ---
 
 ## Overview

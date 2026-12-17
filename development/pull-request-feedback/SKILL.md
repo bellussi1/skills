@@ -1,23 +1,26 @@
 ---
 name: pull-request-feedback
-description: "Use when asked to triage and address reviewer comments on a specific pull request."
+description: "Triage pull request review comments, verify each claim against the actual code and apply minimal, tested fixes."
 metadata:
-  tags: "development code-review collaboration git"
+  tags: "development code-review git workflow"
 ---
 
-# Pull Request Feedback
+# Pull request feedback
 
-## Establish the scope
+Treat every review comment as a hypothesis to verify against the codebase, not an order to blindly edit.
 
-Read the base and head revisions, prior discussion and surrounding code. Map each request to a current line or mark it outdated.
+## Triage comments
 
-## Work through the task
+1. Group comments by severity: correctness/security blockers, behavioral edge cases, and style/naming nits.
+2. For each comment, read the surrounding code and tests to verify whether the reviewer's concern holds.
+3. If a reviewer's suggestion introduces a bug or contradicts project conventions, explain why with concrete evidence instead of applying it silently.
 
-Group duplicate suggestions, reproduce factual claims and classify each as fix, clarification, obsolete or disagreement with evidence. Preserve unrelated edits.
+## Fix and verify
 
-## Verify and deliver
-
-Return a thread-by-thread change map, tests and draft replies. Post comments, resolve threads or push only with explicit authorization.
+- Apply the smallest fix that resolves the root issue without unrelated refactors.
+- Add or update a focused test for any behavioral or edge-case fix.
+- Re-run the relevant test suite, linter and typecheck after the final edit.
+- Summarize each comment with its resolution (fixed, won't fix with reason, or needs clarification) and the exact checks run.
 
 ## Practice case
 

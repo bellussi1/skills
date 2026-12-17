@@ -2,7 +2,7 @@
 name: spreadsheet-analysis
 description: "Use when asked to audit a workbook or summarize tabular data with traceable calculations."
 metadata:
-  tags: "productivity data-analysis quality spreadsheets"
+  tags: "productivity data-analysis quality"
 ---
 
 # Spreadsheet Analysis

@@ -1,23 +1,30 @@
 ---
 name: test-driven-development
-description: "Use when asked to implement a behavior change through a focused failing test, minimal fix and refactor."
+description: "Implement a behavior change or bug fix through a focused failing test, minimal production edit and clean refactor."
 metadata:
-  tags: "development regression-testing test-driven-development testing"
+  tags: "development testing workflow"
 ---
 
-# Test Driven Development
+# Test-driven development
 
-## Establish the scope
+Write the test first so you prove the test can actually fail for the right reason before touching production code.
 
-Choose one observable behavior and state the example in domain terms. Find the nearest existing test boundary and avoid mocking the behavior under test.
+## Red: write a failing test
 
-## Work through the task
+1. Pick one observable behavior or bug reproduction in domain terms.
+2. Find the nearest existing test boundary. Avoid mocking the behavior you are trying to verify.
+3. Run the test and **confirm it fails** for the expected reason (not a syntax error or missing import).
 
-Run the test before editing production code. Require failure for the intended reason. Apply the smallest correction, rerun the focused test and remove duplication while green.
+## Green: minimal fix
 
-## Verify and deliver
+1. Write the smallest production change that makes the failing test pass.
+2. Re-run the focused test and confirm it passes.
 
-Run adjacent tests and report the initial failure, final result and constraints left outside scope.
+## Refactor: clean while green
+
+1. Remove duplication, clarify naming or extract helpers without changing behavior.
+2. Re-run the focused test and adjacent suite to confirm nothing regressed.
+3. Report the initial failure, the minimal change, and the final test output.
 
 ## Practice case
 

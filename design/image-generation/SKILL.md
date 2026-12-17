@@ -1,23 +1,26 @@
 ---
 name: image-generation
-description: "Use when asked to create an original image brief, generate visual variants or refine a supplied image while preserving specified details."
+description: "Create an original image brief, generate visual variants or refine a supplied image while preserving specified subject, composition and brand constraints."
 metadata:
-  tags: "design art-direction image-generation visual-design"
+  tags: "design visual-design workflow"
 ---
 
-# Image Generation
+# Image generation
 
-## Establish the scope
+Treat image generation as an iterative art-direction loop, not a one-shot prompt lottery.
 
-List the intended surface, aspect ratio, subject, rights-cleared references and elements that must remain unchanged. Distinguish required text from visual inspiration.
+## Build the brief
 
-## Work through the task
+1. **Subject and action:** define what is in frame, its pose or state, and what must stay out of frame.
+2. **Composition and aspect ratio:** specify framing (close-up, wide, top-down), focal point, negative space for text overlays and target aspect ratio.
+3. **Lighting, palette and medium:** name the light source, color temperature, texture and medium (editorial photo, vector diagram, 3D render) instead of generic quality buzzwords ("8k masterpiece").
+4. **Invariants for edits:** when refining an existing image, list what must remain unchanged (logo geometry, face, product proportions, background).
 
-Compose the prompt in layers covering viewpoint, subject geometry, light, palette and negative space. Change one variable per iteration and keep a record of the inputs.
+## Review and iterate
 
-## Verify and deliver
-
-Inspect edges, anatomy, small text and the actual crop. Report which assets were generated, what was only planned and which constraints remain unmet. Confirm costs before paid calls.
+- Inspect generated outputs at full size for text artifacts, warped hands/geometry, and brand-color drift.
+- Change one variable per iteration (lighting, framing or background) so you know what fixed the issue.
+- Confirm licensing and usage rights before shipping generated assets.
 
 ## Practice case
 

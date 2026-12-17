@@ -5,7 +5,7 @@ Start with a task that recurs across projects. Search [the index](TAGS.md) for o
 ## Add a skill
 
 1. Pick a category from GROUPS in scripts/catalog.py. Use the directory key for the path and its category tag first in metadata.
-2. Copy [the template](template/SKILL.md.example) to CATEGORY/NAME/SKILL.md. Use the same lowercase slug for the name and directory. Keep the description on one line as a JSON-quoted string. Use three to six distinct tags. Sort secondary tags alphabetically.
+2. Copy [the template](template/SKILL.md.example) to CATEGORY/NAME/SKILL.md. Use the same lowercase slug for the name and directory. Keep the description on one line as a JSON-quoted string. Use three to five distinct tags from `ALLOWED_TAGS` in `scripts/catalog.py`. Sort secondary tags alphabetically.
 3. Write English instructions. Specify the inputs, decisions, output and checks. Keep synthetic examples in references/example.md using the headings in [the example template](template/example.md). Link resources with paths relative to the skill directory.
 4. Include assets only if they help complete the task. Document script inputs, side effects and limits. Use synthetic fixtures and test a failure case. Do not include personal paths, secrets, private URLs or production data.
 5. Identify the origin and applicable license of reused materials. Preserve attribution and notices, mark changes and include the upstream license. Do not submit unlicensed copies.

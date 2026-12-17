@@ -2,7 +2,7 @@
 name: prompt-engineer
 description: "Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production."
 metadata:
-  tags: "productivity ai-tools prompt-engineering"
+  tags: "productivity ai-agents prompt-engineering"
 ---
 
 # Prompt Engineer (Audit and Rewrite Practice)
@@ -80,6 +80,14 @@ assume permanence.
 ## Additional checks
 
 Build a small evaluation set covering a typical input, a missing field and an instruction embedded in data. Keep these inputs fixed while changing the prompt. Compare grounded fields, output validity and unnecessary clarification requests. Preserve the original if the revision regresses a critical case.
+
+## Refine vague coding requests
+
+When asked to turn a vague software engineering request into a concrete implementation brief:
+
+- **Preserve the user's goal.** Produce a compact brief with: objective, existing context to inspect, requirements, constraints, non-goals, acceptance criteria and verification commands.
+- **Surface ambiguities.** Mark assumptions and open questions explicitly instead of guessing.
+- **Stay minimal.** Avoid prescribing architecture or speculative dependencies. Do not implement unless explicitly requested.
 
 ## Practice case
 

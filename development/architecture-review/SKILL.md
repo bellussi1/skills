@@ -1,23 +1,29 @@
 ---
 name: architecture-review
-description: "Use when asked to evaluate module boundaries and dependencies before a refactor or architecture decision."
+description: "Review system or module architecture for coupling, state ownership, failure boundaries, data flow and operational trade-offs."
 metadata:
-  tags: "development architecture code-review maintainability"
+  tags: "development architecture code-review"
 ---
 
-# Architecture Review
+# Architecture review
 
-## Establish the scope
+Evaluate how a system behaves under change, failure and scale—not just whether the diagram looks clean.
 
-Choose a representative change and trace its callers, data ownership and side effects. Distinguish actual runtime imports from type-only references.
+## Map the boundaries
 
-## Work through the task
+1. **Entry points and data flow:** trace a request from ingress through validation, business logic, persistence and external calls.
+2. **State ownership:** identify which component owns each piece of mutable state and whether duplicate sources of truth can drift.
+3. **Failure boundaries:** check what happens when a downstream dependency times out, returns partial data or is retried.
 
-Map dependencies and identify where one decision forces unrelated changes. Compare a local seam, a larger extraction and leaving the boundary intact against the same change scenario.
+## Evaluate trade-offs
 
-## Verify and deliver
+- **Coupling:** flag shared mutable globals, circular imports and leaky abstractions where callers depend on internal storage details.
+- **Consistency vs. availability:** verify whether operations need transactions, idempotency keys or eventual consistency.
+- **Operational cost:** check observability (logs, metrics, traces), deployment blast radius and rollback safety.
 
-Return a diagram or edge list, file evidence, trade-offs, the smallest reversible step and a check protecting behavior.
+## Deliver actionable findings
+
+Rank findings by risk (data loss/security, correctness, maintainability). For each finding, cite the exact module or boundary, the failure scenario and the smallest structural fix.
 
 ## Practice case
 

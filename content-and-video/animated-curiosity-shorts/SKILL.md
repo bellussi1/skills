@@ -2,7 +2,7 @@
 name: animated-curiosity-shorts
 description: "Plan a short animated explainer around one verifiable fact, from narration and shot timing to caption review."
 metadata:
-  tags: "content-and-video animation short-form-video video-production"
+  tags: "content-and-video animation video-production"
 ---
 
 # Animated curiosity shorts

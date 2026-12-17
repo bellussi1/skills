@@ -1,23 +1,28 @@
 ---
 name: git-worktrees
-description: "Use when asked to isolate independent local changes or compare branches without disrupting current edits."
+description: "Use git worktrees to isolate parallel branches, reviews or experiments without polluting the main working tree."
 metadata:
-  tags: "development git version-control worktrees"
+  tags: "development git workflow"
 ---
 
-# Git Worktrees
+# Git worktrees
 
-## Establish the scope
+Use `git worktree` when you need to work on two branches simultaneously (for example, reviewing a PR or running a long build while keeping your current feature branch untouched).
 
-Read git status --short --branch and git worktree list --porcelain. Confirm the starting revision, branch ownership and an unused destination outside tracked files.
+## Create and isolate
 
-## Work through the task
+1. Check `git status` and `git worktree list` first so you know what is already checked out.
+2. Create the worktree outside the main repo directory (or in a dedicated `.worktrees/` folder ignored by git) on a new or existing branch:
+   ```sh
+   git worktree add ../repo-hotfix -b hotfix/auth origin/main
+   ```
+3. Remember that gitignored files (`.env`, `node_modules`, build caches) are not copied automatically—link or install dependencies inside the new worktree before running tests.
 
-Use git worktree add -b NEW_BRANCH NEW_PATH BASE_REF with reviewed values. Verify the new HEAD and keep build output, environment files and ports separate.
+## Avoid common traps
 
-## Verify and deliver
-
-Record path, branch, base and tests. Before authorized cleanup inspect tracked and untracked files. Use git worktree remove only on a clean, confirmed target.
+- **Same branch twice:** Git forbids checking out the same branch in two worktrees simultaneously.
+- **Dirty cleanup:** Never delete a worktree directory manually with `rm -rf` without running `git worktree remove <path>` (or `git worktree prune` afterward).
+- **Orphaned state:** Always verify `git worktree list` after finishing and remove temporary worktrees once merged.
 
 ## Practice case
 

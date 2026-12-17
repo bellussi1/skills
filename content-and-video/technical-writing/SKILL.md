@@ -1,23 +1,30 @@
 ---
 name: technical-writing
-description: "Use when asked to write or revise a technical guide, API explanation or migration note for a defined reader."
+description: "Write clear, accurate technical documentation, guides and API references grounded in verified code, commands and failure modes."
 metadata:
-  tags: "content-and-video documentation editing writing"
+  tags: "content-and-video documentation writing"
 ---
 
-# Technical Writing
+# Technical writing
 
-## Establish the scope
+Good technical writing respects the reader's time: lead with what the tool or change does, show a working example, and document the exact failure modes.
 
-Identify the reader's starting state, desired outcome, prerequisites and destructive operations. Verify names against the supplied implementation.
+## Before drafting
 
-## Work through the task
+1. Identify the reader (new contributor, operator, API consumer) and the single task they need to complete.
+2. Verify every command, flag, file path, version and default value against the actual code or tool output. Never document unverified flags from memory.
+3. Cut throat-clearing ("In today's fast-paced world...", "Let's dive in"). Start with the concrete purpose.
 
-Lead with the shortest working path. Pair commands with expected output, explain decisions near the relevant step and label placeholders. Remove unsupported claims and redundant introductions.
+## Structure for scanning
 
-## Verify and deliver
+- **Summary first:** one or two sentences stating what it does and when to use it.
+- **Prerequisites:** required runtimes, permissions or environment variables.
+- **Runnable example:** copy-pasteable command or snippet with expected output.
+- **Failure modes:** common errors, why they happen and how to recover.
 
-Follow the instructions from a clean starting point where possible. Include one likely failure and its recovery. Mark commands that were not executed.
+## Review against reality
+
+Run the documented commands in a clean environment or check them against the codebase. Remove vague claims ("fast", "easy", "seamless") and replace them with observable behavior.
 
 ## Practice case
 

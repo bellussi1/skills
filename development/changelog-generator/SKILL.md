@@ -1,23 +1,29 @@
 ---
 name: changelog-generator
-description: "Use when asked to turn a Git revision range into release notes organized by user-visible impact."
+description: "Turn git commit history and pull requests into clear, user-facing release notes grouped by impact, breaking changes and upgrade steps."
 metadata:
-  tags: "development documentation git release-management"
+  tags: "development automation documentation git"
 ---
 
-# Changelog Generator
+# Changelog generator
 
-## Establish the scope
+Users care about what changed for them, not internal commit hygiene. Translate commit logs into impact-oriented release notes.
 
-Resolve the previous release and target revision. Check ancestry and inspect both the commit range and net diff, including reverted and squashed work.
+## Gather verified changes
 
-## Work through the task
+1. Inspect the exact commit range (`git log <prev>..<next>`) and merged PRs. Never invent changes not present in the diff.
+2. Filter out noise: formatting-only commits, CI tweaks, lockfile bumps without user impact and reverted commits.
+3. Flag breaking changes first—removed flags, renamed endpoints, changed defaults or required migrations.
 
-Group changes by affected workflow. Explain behavior before and after, list required migration steps and link verified issues. Separate internal maintenance from user changes.
+## Group and write
 
-## Verify and deliver
+Organize entries by user impact:
+- **Breaking changes** (with exact before/after migration steps)
+- **Features** (what new capability is unlocked)
+- **Fixes** (what broken behavior is now resolved)
+- **Performance & security** (with measured numbers when available)
 
-Cross-check every claim against the final tree. Return draft notes, unresolved compatibility questions and the exact range. Keep publishing separate.
+Write each item in plain, active language ("Fix crash when..." rather than "Fixed a bug in `ParserImpl`"). Link PRs or issues only when verified in the repo.
 
 ## Practice case
 

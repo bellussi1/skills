@@ -19,7 +19,7 @@ For rapid input, let the latest requested state win. Cancel superseded callbacks
 
 ## Verify
 
-Test keyboard activation, repeated clicks, resizing, background tabs and [reduced motion](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html). Remove nonessential spatial movement in the reduced path. Preserve feedback through labels, contrast or immediate state changes. Return the state table, observed behavior and remaining performance risks.
+Test keyboard activation, repeated clicks, resizing, background tabs and [reduced motion](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html). Probe mid-flight reversals (closing a panel before it finishes opening), rapid double-triggers and layout-thrashing properties (`width`, `height`, `top`, `left` instead of `transform`/`opacity`). Remove nonessential spatial movement in the reduced path. Preserve feedback through labels, contrast or immediate state changes. Return the state table, observed behavior and remaining performance risks.
 
 ## Practice case
 

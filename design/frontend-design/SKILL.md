@@ -2,7 +2,7 @@
 name: frontend-design
 description: "Design a responsive interface from content and user tasks. Use for new screens, layout decisions and empty, loading or failure states."
 metadata:
-  tags: "design frontend responsive-design visual-design"
+  tags: "design frontend visual-design"
 ---
 
 # Frontend design

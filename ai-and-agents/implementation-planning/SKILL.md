@@ -1,23 +1,33 @@
 ---
 name: implementation-planning
-description: "Use when asked to turn an approved outcome into an implementation plan with dependencies and acceptance checks."
+description: "Turn a feature request or bug report into a step-by-step implementation plan with explicit assumptions, file targets, rollback paths and verification checks."
 metadata:
-  tags: "ai-and-agents ai-agents planning software-engineering"
+  tags: "ai-and-agents architecture planning workflow"
 ---
 
-# Implementation Planning
+# Implementation planning
 
-## Establish the scope
+A plan exists to catch wrong assumptions before editing files. Keep it grounded in the actual repository, never in guesses about what files might exist.
 
-Inspect current behavior and constraints. Separate confirmed requirements, open decisions and reversible assumptions. State the smallest useful result.
+## Inspect before writing
 
-## Work through the task
+1. Read the project instructions, manifests and the exact files or tests that own the behavior.
+2. Separate verified facts from assumptions. If an assumption changes the architecture or public contract, surface it before writing code.
+3. State explicit non-goals so the implementation does not drift into unrelated refactors.
 
-Split work into independently verifiable changes. For each, name affected files, prerequisites, expected behavior, check and recovery strategy. Identify the critical path.
+## Structure the plan
 
-## Verify and deliver
+For each step, specify:
+- **Target files or symbols** to create, edit or delete.
+- **Concrete change** and why it preserves existing invariants.
+- **Verification command** (unit test, typecheck, build or manual check) that proves the step worked.
+- **Re-plan triggers**: conditions under which execution must stop and re-evaluate instead of guessing.
 
-Return a dependency-ordered plan with explicit completion criteria and a first executable step. Distinguish plans from completed work.
+## Common failures to avoid
+
+- Writing steps like "update the backend" without naming the route, handler or schema.
+- Planning a big-bang rewrite when a small, reversible slice can be verified first.
+- Omitting failure cases, migrations or rollback steps.
 
 ## Practice case
 

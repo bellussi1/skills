@@ -2,7 +2,7 @@
 name: publication-verification
 description: "Pre-publication verification — revalidate numbers in production and check slot, draft, and approval before citing or publishing."
 metadata:
-  tags: "content-and-video fact-checking publication quality"
+  tags: "content-and-video publishing quality"
 ---
 
 # Publication Verification

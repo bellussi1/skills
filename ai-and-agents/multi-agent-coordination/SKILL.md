@@ -2,7 +2,7 @@
 name: multi-agent-coordination
 description: "Plan explicitly authorized parallel work, assign non-overlapping responsibilities and verify the integrated result."
 metadata:
-  tags: "ai-and-agents ai-agents collaboration planning"
+  tags: "ai-and-agents architecture planning workflow"
 ---
 
 # Multi-agent coordination

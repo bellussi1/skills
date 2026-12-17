@@ -2,7 +2,7 @@
 name: accessibility-design-checker
 description: "Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content."
 metadata:
-  tags: "development accessibility design frontend wcag"
+  tags: "development accessibility design frontend"
 ---
 
 ## Overview

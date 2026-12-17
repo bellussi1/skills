@@ -2,7 +2,7 @@
 name: cover-letter-writer
 description: "Write concise, role-specific cover letters that connect the candidate's story to the employer's needs."
 metadata:
-  tags: "career cover-letter job-search writing"
+  tags: "career job-search writing"
 ---
 
 ## Overview

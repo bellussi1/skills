@@ -2,7 +2,7 @@
 name: weekly-review
 description: "Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive."
 metadata:
-  tags: "productivity planning routines weekly-review"
+  tags: "productivity planning workflow"
 ---
 
 # Weekly Review

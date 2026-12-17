@@ -2,7 +2,7 @@
 name: playwright-pro
 description: "Browser automation with Playwright — reliable selectors, waits, and test patterns — use for E2E testing and scripted browsing."
 metadata:
-  tags: "development browser-automation e2e-testing playwright testing"
+  tags: "development automation playwright testing"
 ---
 
 ## Overview

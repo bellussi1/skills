@@ -2,7 +2,7 @@
 name: seo-site-auditor
 description: "Audit websites for SEO: crawling, technical checks, metadata, Core Web Vitals, structured data, and prioritized fixes. Use when diagnosing search visibility problems."
 metadata:
-  tags: "seo-marketing seo site-audit technical-seo"
+  tags: "seo-marketing marketing performance"
 ---
 
 # SEO Site Auditor

@@ -2,7 +2,7 @@
 name: cloudflare-pro
 description: "Review Cloudflare Workers, Wrangler environments, routing, DNS, origin connectivity and shared caching with isolated checks."
 metadata:
-  tags: "development cloudflare devops dns edge-computing"
+  tags: "development cloudflare devops performance"
 ---
 
 # Cloudflare engineering

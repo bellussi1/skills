@@ -2,7 +2,7 @@
 name: docker-pro
 description: "Docker guidance — Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security."
 metadata:
-  tags: "development containers devops docker"
+  tags: "development devops docker"
 ---
 
 ## Overview

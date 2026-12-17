@@ -2,7 +2,7 @@
 name: context-management
 description: "Compress a long session into a decision-ready summary while preserving evidence, constraints and unresolved risks."
 metadata:
-  tags: "ai-and-agents ai-agents context-management documentation"
+  tags: "ai-and-agents documentation optimization workflow"
 ---
 
 # Context management

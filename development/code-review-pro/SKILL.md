@@ -2,7 +2,7 @@
 name: code-review-pro
 description: "Professional code review craft: review strategy, feedback that lands, reviewer efficiency, and team review culture. Use when reviewing code or improving a team's review process."
 metadata:
-  tags: "development code-review collaboration quality"
+  tags: "development code-review quality"
 ---
 
 # Code Review Pro

@@ -2,7 +2,7 @@
 name: daily-briefing
 description: "Build a morning briefing ritual: overnight priorities, today's calendar, weather-aware planning, and top 3 focus items as a concise chat summary."
 metadata:
-  tags: "productivity daily-briefing planning routines"
+  tags: "productivity planning workflow"
 ---
 
 # Daily Briefing

@@ -2,7 +2,7 @@
 name: ollama-local
 description: "Run LLMs locally — model selection, setup, quantization choices, API usage, and practical local workflows. Use when you want private, offline, or cost-free model inference on your own machine."
 metadata:
-  tags: "development ai-tools local-llm ollama"
+  tags: "development ai-agents ollama optimization"
 ---
 
 # Local LLM Inference

@@ -2,7 +2,7 @@
 name: translation-pro
 description: "Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms."
 metadata:
-  tags: "content-and-video localization translation"
+  tags: "content-and-video publishing translation"
 ---
 
 ## Overview
