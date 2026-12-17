@@ -1,8 +1,8 @@
 ---
 name: para-method
-description: Organize everything with the PARA method — Projects, Areas, Resources, and Archives — in any tool. Use when your information is scattered and you need a simple organizing system.
-category: productivity
-tags: [productivity, para-method, organization, knowledge-management]
+description: "Organize everything with the PARA method — Projects, Areas, Resources, and Archives — in any tool. Use when your information is scattered and you need a simple organizing system."
+metadata:
+  tags: "productivity knowledge-management organization para-method"
 ---
 
 # PARA Method

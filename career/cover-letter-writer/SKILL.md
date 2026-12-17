@@ -1,8 +1,8 @@
 ---
 name: cover-letter-writer
-description: Write concise, role-specific cover letters that connect the candidate's story to the employer's needs.
-category: career
-tags: [career, cover-letter, job-search, writing]
+description: "Write concise, role-specific cover letters that connect the candidate's story to the employer's needs."
+metadata:
+  tags: "career cover-letter job-search writing"
 ---
 
 ## Overview
@@ -19,7 +19,7 @@ to a specific posting, with a voice that matches the company's culture.
 
 - A job posting explicitly requests a cover letter
 
-- - Applying to startups, nonprofits, or creative roles where the letter carries
+- Applying to startups, nonprofits, or creative roles where the letter carries
   weight
 
 - Career pivots where the resume alone doesn't explain the "why"
@@ -30,26 +30,26 @@ to a specific posting, with a voice that matches the company's culture.
 
 ## Core concepts
 
-- - - **The 3-paragraph structure.** Paragraph 1: the hook — which role, why
+- **The 3-paragraph structure.** Paragraph 1: the hook — which role, why
   this company specifically
   (one concrete reason). Paragraph 2: the proof — 1-2 achievements mapped to the
 posting's top
   requirements. Paragraph 3: the close — enthusiasm, logistics, call to action.
-- - - **Mirror, don't parrot.** Use the posting's vocabulary for skills and
+- **Mirror, don't parrot.** Use the posting's vocabulary for skills and
   problems, but in your own
   sentences. This signals fit without sounding like a keyword list.
-- - - **One story beats three claims.** A single vivid example ("cut churn 18%
+- **One story beats three claims.** A single vivid example ("cut churn 18%
   at a Series B SaaS") is
   more persuasive than "I am results-driven, collaborative, and innovative."
-- - - **Voice calibration.** A fintech bank and a game studio want different
+- **Voice calibration.** A fintech bank and a game studio want different
   tones. Read the posting
   and the company's public writing, then match formality — slightly warmer than
 the posting, never
   colder.
-- - - **The referral line.** If referred, say so in the first two sentences:
+- **The referral line.** If referred, say so in the first two sentences:
   "Jane Park suggested I
   apply" — it's the highest-signal sentence a letter can contain.
-- - - **Brevity is respect.** Hiring managers skim. 250 words that get read beat
+- **Brevity is respect.** Hiring managers skim. 250 words that get read beat
   600 words that get
   closed.
 
@@ -83,22 +83,22 @@ Generic flattery
 
 ## Common pitfalls
 
-- - - **Summarizing the resume.** If the letter just narrates the work history,
+- **Summarizing the resume.** If the letter just narrates the work history,
   it adds zero
   information. It should add context the resume can't: motivation, fit,
 trajectory.
-- - - **Starting with "I am writing to apply for..."** Dead on arrival. Open
+- **Starting with "I am writing to apply for..."** Dead on arrival. Open
   with the specific reason
   this role at this company, or the referral.
-- - - **Apologizing for gaps or pivots.** Frame transitions as deliberate
+- **Apologizing for gaps or pivots.** Frame transitions as deliberate
   ("after five years in
   support, I moved into success to own outcomes end-to-end") — never defensive.
-- - - **Over-formatting.** No tables, no headers with graphics, no unusual
+- **Over-formatting.** No tables, no headers with graphics, no unusual
   fonts. A clean letter in
   the same font as the resume.
-- - - **Sending the same letter everywhere.** Recruiters can smell a mail merge.
+- **Sending the same letter everywhere.** Recruiters can smell a mail merge.
   One customized
   paragraph per company is the minimum viable effort.
-- - - **Forgetting the attachment basics.** PDF named
+- **Forgetting the attachment basics.** PDF named
   "FirstName-LastName-Cover-Letter.pdf", and if
   pasted into a form, strip formatting that breaks in plain text.

@@ -1,8 +1,8 @@
 ---
 name: nextjs-pro
-description: Idiomatic Next.js: App Router, Server Components, data fetching/caching, and production deployment. Use when writing, reviewing, or structuring Next.js applications.
-category: development
-tags: [development, nextjs, react, frontend, typescript]
+description: "Idiomatic Next.js: App Router, Server Components, data fetching/caching, and production deployment. Use when writing, reviewing, or structuring Next.js applications."
+metadata:
+  tags: "development frontend nextjs react typescript"
 ---
 
 # Next.js Pro

@@ -1,8 +1,8 @@
 ---
 name: prompt-engineer
-description: Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production.
-category: productivity
-tags: [productivity, prompt-engineering, ai-tools]
+description: "Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production."
+metadata:
+  tags: "productivity ai-tools prompt-engineering"
 ---
 
 # Prompt Engineer (Audit and Rewrite Practice)

@@ -1,8 +1,8 @@
 ---
 name: social-media-designer
-description: Create posts, carousels, stories, and reel covers that make people stop scrolling, with per-network sizes, a strong hook, and a consistent visual identity. Use when someone asks for an idea, a slide outline, or a review of visual content for social media.
-category: content-and-video
-tags: [content-and-video, social-media, design, visual-content]
+description: "Create posts, carousels, stories, and reel covers that make people stop scrolling, with per-network sizes, a strong hook, and a consistent visual identity. Use when someone asks for an idea, a slide outline, or a review of visual content for social media."
+metadata:
+  tags: "content-and-video design social-media visual-content"
 ---
 
 # Social Media Designer

@@ -1,8 +1,8 @@
 ---
 name: typescript-pro
-description: Idiomatic TypeScript: strict typing, generics, discriminated unions, project setup, and type-driven design. Use when writing or reviewing TypeScript, or configuring TS projects.
-category: development
-tags: [development, typescript, frontend, type-safety]
+description: "Idiomatic TypeScript: strict typing, generics, discriminated unions, project setup, and type-driven design. Use when writing or reviewing TypeScript, or configuring TS projects."
+metadata:
+  tags: "development frontend type-safety typescript"
 ---
 
 # TypeScript Pro

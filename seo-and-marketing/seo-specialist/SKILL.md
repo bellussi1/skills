@@ -1,8 +1,8 @@
 ---
 name: seo-specialist
-description: Execute technical and strategic SEO — audits, keyword strategy, link building, and sustainable organic growth.
-category: seo-marketing
-tags: [seo-marketing, seo, keyword-strategy, link-building]
+description: "Execute technical and strategic SEO — audits, keyword strategy, link building, and sustainable organic growth."
+metadata:
+  tags: "seo-marketing keyword-strategy link-building seo"
 ---
 
 ## Overview

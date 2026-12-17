@@ -1,8 +1,8 @@
 ---
 name: subtitle-pro
-description: Create video subtitles and closed captions with accurate text, comfortable reading time, SRT or VTT format, and a final review. Use when someone asks to subtitle a video, fix automatic captions, or prepare a subtitle file.
-category: content-and-video
-tags: [content-and-video, subtitles, video-production, accessibility]
+description: "Create video subtitles and closed captions with accurate text, comfortable reading time, SRT or VTT format, and a final review. Use when someone asks to subtitle a video, fix automatic captions, or prepare a subtitle file."
+metadata:
+  tags: "content-and-video accessibility subtitles video-production"
 ---
 
 # Professional Subtitles

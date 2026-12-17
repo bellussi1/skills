@@ -1,8 +1,8 @@
 ---
 name: playwright-pro
-description: Browser automation with Playwright — reliable selectors, waits, and test patterns — use for E2E testing and scripted browsing.
-category: development
-tags: [development, playwright, testing, browser-automation, e2e-testing]
+description: "Browser automation with Playwright — reliable selectors, waits, and test patterns — use for E2E testing and scripted browsing."
+metadata:
+  tags: "development browser-automation e2e-testing playwright testing"
 ---
 
 ## Overview

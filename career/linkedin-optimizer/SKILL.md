@@ -1,8 +1,8 @@
 ---
 name: linkedin-optimizer
-description: Rewrite LinkedIn profiles to surface in recruiter searches, with a strong headline that attracts opportunities. Use when the user asks to improve their headline, About section, or experience entries.
-category: career
-tags: [career, linkedin, personal-branding, job-search]
+description: "Rewrite LinkedIn profiles to surface in recruiter searches, with a strong headline that attracts opportunities. Use when the user asks to improve their headline, About section, or experience entries."
+metadata:
+  tags: "career job-search linkedin personal-branding"
 ---
 
 # LinkedIn Optimizer

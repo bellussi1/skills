@@ -1,8 +1,8 @@
 ---
 name: technical-interview-prep
-description: Prepare for coding interviews with DSA patterns, timed practice, and communication coaching.
-category: career
-tags: [career, interview-prep, coding-interviews, algorithms]
+description: "Prepare for coding interviews with DSA patterns, timed practice, and communication coaching."
+metadata:
+  tags: "career algorithms coding-interviews interview-prep"
 ---
 
 ## Overview
@@ -29,31 +29,31 @@ think-aloud communication that interviewers actually score.
 
 ## Core concepts
 
-- - - **Patterns over problems.** ~15 patterns cover most interviews: two
+- **Patterns over problems.** ~15 patterns cover most interviews: two
   pointers, sliding window,
   binary search, BFS/DFS, backtracking, heaps, dynamic programming (core
 patterns), intervals,
   tries, graphs (union-find, topological sort). Master the pattern's template
 and recognition cues,
   not 500 individual solutions.
-- - - **The 45-minute performance.** Typical structure: 5 min clarifying, 10 min
+- **The 45-minute performance.** Typical structure: 5 min clarifying, 10 min
   brute force +
   optimization discussion, 20 min coding, 10 min testing + follow-ups. Practice
 the full arc, not
   just the coding.
-- - - **Think aloud, always.** Interviewers can't score silent brilliance.
+- **Think aloud, always.** Interviewers can't score silent brilliance.
   Narrate: restate the
   problem, state assumptions, describe the brute force, identify the
 optimization, then code.
   Silence is the most common failure mode.
-- - - **Clarify before coding.** Ask about input sizes, edge cases, and
+- **Clarify before coding.** Ask about input sizes, edge cases, and
   constraints. "Can the array be
   empty? Are numbers sorted?" These questions signal seniority and prevent
 wasted work.
-- - - **Test your code out loud.** Walk through an example input line by line
+- **Test your code out loud.** Walk through an example input line by line
   after coding. Catching
   your own bug in the dry run impresses; the interviewer catching it doesn't.
-- - - **Spaced, timed practice.** 1-2 problems daily with a timer beats weekend
+- **Spaced, timed practice.** 1-2 problems daily with a timer beats weekend
   marathons. Track
   pattern mastery (can you solve an unseen medium in 25 minutes?) rather than
 total problems solved.
@@ -93,22 +93,22 @@ change?
 
 ## Common pitfalls
 
-- - - **Grinding without patterns.** Solving 300 random problems builds
+- **Grinding without patterns.** Solving 300 random problems builds
   familiarity, not mastery.
   Pattern-based study is 3x more efficient.
-- - - **Silent solving.** Practicing alone in silence, then freezing when asked
+- **Silent solving.** Practicing alone in silence, then freezing when asked
   to narrate. Always
   practice aloud — it's a separate skill.
-- - - **Jumping to code.** Coding before clarifying and discussing approach.
+- **Jumping to code.** Coding before clarifying and discussing approach.
   Interviewers score the
   discussion as much as the solution.
-- - - **Memorizing solutions.** Reciting a known solution collapses on any
+- **Memorizing solutions.** Reciting a known solution collapses on any
   twist. Understand the
   pattern deeply enough to derive it.
-- - - **Ignoring behavioral rounds.** Many candidates ace coding and fail
+- **Ignoring behavioral rounds.** Many candidates ace coding and fail
   culture/behavioral screens.
   Split prep time accordingly (see interview-coach).
-- - - **No complexity analysis.** "What's the time and space complexity?" is
+- **No complexity analysis.** "What's the time and space complexity?" is
   asked almost every time.
   Practice stating Big-O confidently for every solution, including tradeoffs of
 alternatives.

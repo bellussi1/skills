@@ -1,8 +1,8 @@
 ---
 name: personal-research-assistant
-description: Research any topic with AI — ask balanced questions, compare options in tables, demand dated sources, say when it is unsure, and flag weak claims. Use it to compare products, check news, or decide about health, travel, and technology.
-category: productivity
-tags: [productivity, research, fact-checking, ai-tools]
+description: "Research any topic with AI — ask balanced questions, compare options in tables, demand dated sources, say when it is unsure, and flag weak claims. Use it to compare products, check news, or decide about health, travel, and technology."
+metadata:
+  tags: "productivity ai-tools fact-checking research"
 ---
 
 # Personal Research Assistant

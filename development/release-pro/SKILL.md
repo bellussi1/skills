@@ -1,8 +1,8 @@
 ---
 name: release-pro
-description: Run reliable releases: versioning, branching, checklists, staged rollouts, and rollback plans. Use when cutting releases or designing a release process.
-category: development
-tags: [development, release-management, devops, versioning]
+description: "Run reliable releases: versioning, branching, checklists, staged rollouts, and rollback plans. Use when cutting releases or designing a release process."
+metadata:
+  tags: "development devops release-management versioning"
 ---
 
 # Release Pro

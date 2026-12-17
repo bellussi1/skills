@@ -1,8 +1,8 @@
 ---
 name: aeo-geo
 description: "Optimize content for AI answer engines (AEO/GEO): citation-friendly structure, factual precision, and measuring AI visibility. Use when AI search drives discovery."
-category: seo-marketing
-tags: [seo-marketing, aeo, geo, ai-visibility, content-strategy]
+metadata:
+  tags: "seo-marketing aeo ai-visibility content-strategy geo"
 ---
 
 # AEO / GEO

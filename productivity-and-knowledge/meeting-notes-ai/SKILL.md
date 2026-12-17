@@ -1,8 +1,8 @@
 ---
 name: meeting-notes-ai
-description: Use AI for meeting notes — automated summaries, action item extraction, and turning meetings into searchable knowledge.
-category: productivity
-tags: [productivity, meeting-notes, ai-tools, knowledge-management]
+description: "Use AI for meeting notes — automated summaries, action item extraction, and turning meetings into searchable knowledge."
+metadata:
+  tags: "productivity ai-tools knowledge-management meeting-notes"
 ---
 
 ## Overview

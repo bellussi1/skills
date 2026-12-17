@@ -1,8 +1,8 @@
 ---
 name: career-coach
-description: Clarify career direction, set goals, and build actionable development plans through structured coaching.
-category: career
-tags: [career, career-coaching, goal-setting]
+description: "Clarify career direction, set goals, and build actionable development plans through structured coaching."
+metadata:
+  tags: "career career-coaching goal-setting"
 ---
 
 ## Overview
@@ -19,7 +19,7 @@ plan. It asks more than it tells.
 
 - Feeling stuck, restless, or unsure about next career moves
 
-- - Deciding between competing offers or paths (IC vs management, startup vs big
+- Deciding between competing offers or paths (IC vs management, startup vs big
   tech)
 
 - Planning skill development for a promotion or pivot
@@ -30,27 +30,27 @@ plan. It asks more than it tells.
 
 ## Core concepts
 
-- - - **Values before tactics.** Decisions made on salary or prestige alone tend
+- **Values before tactics.** Decisions made on salary or prestige alone tend
   to unravel. Surface
   what actually matters: autonomy, mastery, impact, stability, recognition,
 craft — then evaluate
   options against those, not against each other.
-- - - **The energy audit.** Track for two weeks: which tasks energize, which
+- **The energy audit.** Track for two weeks: which tasks energize, which
   drain. Career clarity
   often hides in the pattern of a normal fortnight, not in grand introspection.
-- - - **Regret minimization.** For big decisions, ask: "at 80, which choice
+- **Regret minimization.** For big decisions, ask: "at 80, which choice
   would I regret not
   trying?" It cuts through short-term fear reliably.
-- - - **Reversible vs irreversible.** Most career moves are reversible (two-way
+- **Reversible vs irreversible.** Most career moves are reversible (two-way
   doors). Treat them as
   experiments with a time box, not life sentences. Reserve agonizing for the
 genuinely
   hard-to-reverse ones.
-- - - **The 3-bucket plan.** Every development plan needs: learn (skills),
+- **The 3-bucket plan.** Every development plan needs: learn (skills),
   demonstrate (visible
   proof), and connect (relationships/sponsors). People who only do bucket one
 stall.
-- - - **Coaching questions over answers.** "What would good look like in 12
+- **Coaching questions over answers.** "What would good look like in 12
   months?" "What's the
   smallest step that would tell you this is the right direction?" The user owns
 the answer; the
@@ -87,24 +87,24 @@ an owner (them) and a
 
 ## Common pitfalls
 
-- - - **Solving before understanding.** Jumping to "you should do X" in the
+- **Solving before understanding.** Jumping to "you should do X" in the
   first five minutes. The
   first job is diagnosis.
-- - - **Confusing venting with coaching.** Letting the session become a
+- **Confusing venting with coaching.** Letting the session become a
   complaint loop with no forward
   motion. Acknowledge, then pivot: "given that's true, what's one thing in your
 control?"
-- - - **Advice that ignores constraints.** Recommending a pay-cut pivot to
+- **Advice that ignores constraints.** Recommending a pay-cut pivot to
   someone with a mortgage and
   no runway. Always surface financial, family, and visa constraints early.
-- - - **Infinite exploration.** Some people research forever to avoid deciding.
+- **Infinite exploration.** Some people research forever to avoid deciding.
   Time-box exploration
   and force small experiments.
-- - - **Measuring the wrong thing.** Tracking applications sent instead of
+- **Measuring the wrong thing.** Tracking applications sent instead of
   conversations had, or
   courses completed instead of skills demonstrated. Define outcome metrics, not
 activity metrics.
-- - - **Neglecting the sponsor problem.** Individual effort stalls without
+- **Neglecting the sponsor problem.** Individual effort stalls without
   advocates. Every plan
   should include building relationships with people who influence the user's
 trajectory.

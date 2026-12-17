@@ -1,8 +1,8 @@
 ---
 name: rxjs-pro
-description: Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use for event streams, async orchestration, and complex data flows.
-category: development
-tags: [development, rxjs, reactive-programming, typescript, frontend]
+description: "Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use for event streams, async orchestration, and complex data flows."
+metadata:
+  tags: "development frontend reactive-programming rxjs typescript"
 ---
 
 # RxJS Pro

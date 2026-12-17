@@ -1,8 +1,8 @@
 ---
 name: brand-voice
-description: Build a writing style profile from real texts (posts, articles, emails, website copy) and reuse that profile across content, messages, and social media. Use when you want to keep a brand's or person's tone of voice without falling into generic AI text.
-category: content-and-video
-tags: [content-and-video, brand-voice, writing, branding]
+description: "Build a writing style profile from real texts (posts, articles, emails, website copy) and reuse that profile across content, messages, and social media. Use when you want to keep a brand's or person's tone of voice without falling into generic AI text."
+metadata:
+  tags: "content-and-video brand-voice branding writing"
 ---
 
 # Brand Voice

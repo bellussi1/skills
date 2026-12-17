@@ -1,8 +1,8 @@
 ---
 name: shopping-reference-match-checks
-description: Amend shopping when the user wants an item exactly like a reference piece, so the full spec, price ceiling, and exact size availability are verified before any option is shown.
-category: shopping-monitoring
-tags: [shopping-monitoring, shopping, product-matching, offer-verification]
+description: "Compare product listings against a reference item, required dimensions, available variants and a delivered price limit."
+metadata:
+  tags: "shopping-monitoring offer-verification product-matching shopping"
 ---
 
 # Shopping reference match checks
@@ -50,17 +50,3 @@ tags: [shopping-monitoring, shopping, product-matching, offer-verification]
 - Never call an option identical in specification when any extracted attribute differs, and name the differing attribute instead.
 
 - Rank full matches inside the ceiling first, and show near options that break the spec or ceiling only when no full match exists, labeled with what they give up.
-
-## Available connectors
-
-- [Meta Catalog](/opt/hatch/connectors/meta_catalog_search/CONNECTOR.md) for fast product search with prices, images, variants and checkout eligibility.
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Alternatives for better results
-
-- Offer the reference item itself again when it still meets the spec inside the ceiling and the exact size is selectable in that listing.
-
-- Offer a price or restock watch for the exact size when the only full match is out of stock in that size.

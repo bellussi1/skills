@@ -1,8 +1,8 @@
 ---
 name: video-editor
-description: Plan and guide video editing with story structure, pacing, cuts, sound, and color. Use when someone asks for help editing a YouTube, Reels, Shorts, or TikTok video, or a promotional video.
-category: content-and-video
-tags: [content-and-video, video-editing, video-production, storytelling]
+description: "Plan and guide video editing with story structure, pacing, cuts, sound, and color. Use when someone asks for help editing a YouTube, Reels, Shorts, or TikTok video, or a promotional video."
+metadata:
+  tags: "content-and-video storytelling video-editing video-production"
 ---
 
 # Video Editor

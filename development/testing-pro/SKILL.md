@@ -1,8 +1,8 @@
 ---
 name: testing-pro
-description: Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writing tests, designing test suites, or improving testing practice.
-category: development
-tags: [development, testing, quality, test-strategy]
+description: "Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writing tests, designing test suites, or improving testing practice."
+metadata:
+  tags: "development quality test-strategy testing"
 ---
 
 # Testing Pro

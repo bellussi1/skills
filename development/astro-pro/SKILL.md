@@ -1,8 +1,8 @@
 ---
 name: astro-pro
-description: Idiomatic Astro: islands architecture, content collections, SSR/SSG choices, and performance-first builds. Use when writing, reviewing, or structuring Astro sites.
-category: development
-tags: [development, astro, frontend, static-sites, performance]
+description: "Idiomatic Astro: islands architecture, content collections, SSR/SSG choices, and performance-first builds. Use when writing, reviewing, or structuring Astro sites."
+metadata:
+  tags: "development astro frontend performance static-sites"
 ---
 
 # Astro Pro

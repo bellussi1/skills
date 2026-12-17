@@ -1,8 +1,8 @@
 ---
 name: seo-ai-visibility
-description: "Audit and fix both halves of being found: classic search (Google) and AI answers (ChatGPT and others). Use when a business owner says \"nobody finds me on Google\", \"how do I show up in ChatGPT\", \"make my site AI-friendly\", \"SEO audit\", or \"my store doesn't appear when I ask an AI\". Improves how the site is read and cited, without promising the AI will recommend it."
-category: seo-marketing
-tags: [seo-marketing, seo, ai-visibility, site-audit]
+description: "Audit and fix both halves of being found: classic search (Google) and AI answers (ChatGPT and others). Use when a business owner says \\\"nobody finds me on Google\\\", \\\"how do I show up in ChatGPT\\\", \\\"make my site AI-friendly\\\", \\\"SEO audit\\\", or \\\"my store doesn't appear when I ask an AI\\\". Improves how the site is read and cited, without promising the AI will recommend it."
+metadata:
+  tags: "seo-marketing ai-visibility seo site-audit"
 ---
 
 # SEO and AI Visibility

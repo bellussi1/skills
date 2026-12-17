@@ -1,8 +1,8 @@
 ---
 name: portfolio-builder
-description: Design and build a standout professional portfolio with case studies, project curation, and presentation.
-category: career
-tags: [career, portfolio, personal-branding]
+description: "Design and build a standout professional portfolio with case studies, project curation, and presentation."
+metadata:
+  tags: "career personal-branding portfolio"
 ---
 
 ## Overview
@@ -31,28 +31,28 @@ conversations.
 
 ## Core concepts
 
-- - - **Curation is the skill.** 4-6 excellent projects beat 15 mediocre ones.
+- **Curation is the skill.** 4-6 excellent projects beat 15 mediocre ones.
   Every project should
   answer: does this represent the work I want more of? Cut anything that
 doesn't.
-- - - **Case study structure.** Context (what was the problem?), Role (what did
+- **Case study structure.** Context (what was the problem?), Role (what did
   you actually do?),
   Process (key decisions and why), Outcome (metrics or qualitative results),
 Reflection (what you'd
   do differently). The process section is where seniority shows.
-- - - **Show the thinking, not just the pixels.** Screenshots of final work are
+- **Show the thinking, not just the pixels.** Screenshots of final work are
   table stakes.
   Sketches, wireframes, rejected directions, tradeoff discussions — that's what
 separates juniors
   from seniors in a reviewer's eyes.
-- - - **The 10-second homepage test.** A stranger should grasp in 10 seconds:
+- **The 10-second homepage test.** A stranger should grasp in 10 seconds:
   who you are, what you
   do, and see one impressive thing. Name, discipline, and 3-4 featured projects
 above the fold.
-- - - **Write for skimmers.** Short paragraphs, clear headers, captioned images.
+- **Write for skimmers.** Short paragraphs, clear headers, captioned images.
   Reviewers skim; make
   every section's point obvious from its header and first line.
-- - - **Frictionless contact.** Email, LinkedIn, and resume one click away on
+- **Frictionless contact.** Email, LinkedIn, and resume one click away on
   every page. Every extra
   step between "impressed" and "contacted" loses opportunities.
 
@@ -89,22 +89,22 @@ documented repos.
 
 ## Common pitfalls
 
-- - - **The museum portfolio.** Everything you've ever made, uncurated, from
+- **The museum portfolio.** Everything you've ever made, uncurated, from
   2016 onward. Reviewers
   judge you by your weakest piece — cut ruthlessly.
-- - - **No context on team projects.** "We redesigned the app" — what did you
+- **No context on team projects.** "We redesigned the app" — what did you
   do? Unclear ownership
   makes reviewers assume you did the least impressive part. Be explicit about
 your role.
-- - - **NDA paralysis.** "I can't show anything" is rarely fully true.
+- **NDA paralysis.** "I can't show anything" is rarely fully true.
   Anonymize, recreate simplified
   versions, or build one strong personal project to fill the gap.
-- - - **All visuals, no words.** Beautiful images with no explanation force the
+- **All visuals, no words.** Beautiful images with no explanation force the
   reviewer to guess the
   story. They'll guess wrong or move on.
-- - - **Broken, slow, or desktop-only.** A portfolio that doesn't load on a
+- **Broken, slow, or desktop-only.** A portfolio that doesn't load on a
   phone fails the most basic
   test of craft. Test on real devices.
-- - - **Never updating.** A portfolio frozen in 2022 signals stagnation. Add new
+- **Never updating.** A portfolio frozen in 2022 signals stagnation. Add new
   work quarterly;
   retire anything older than your current skill level.

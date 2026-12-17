@@ -1,8 +1,8 @@
 ---
 name: job-search-strategist
-description: Build a job search system with a target-company list, application tracking, outreach messages, and a weekly routine. Use when the user wants to land a job, unstick a stalled search, or job-hunt discreetly while employed.
-category: career
-tags: [career, job-search, strategy]
+description: "Build a job search system with a target-company list, application tracking, outreach messages, and a weekly routine. Use when the user wants to land a job, unstick a stalled search, or job-hunt discreetly while employed."
+metadata:
+  tags: "career job-search strategy"
 ---
 
 # Job Search Strategist
@@ -23,7 +23,7 @@ Job hunting resembles a sales funnel, and many people treat it like a lottery: a
 
 ## How the AI should apply it
 
-When the user asks for help landing a job, ask first: target role, level, company type, city or remote, employment type (CLT, Brazil's formal employment regime, or PJ, contracting through one's own company), how much time they have per week, and whether they are currently employed. Then follow the step-by-step and deliver: the ideal-company profile, a sample company list, a tracking spreadsheet, ready-to-send messages, and the weekly routine. Do not invent market data, salaries, or response rates: if the user needs a number, they check it against real sources.
+When the user asks for help landing a job, ask first: target role, level, company type, city or remote, employment type (employee or contractor), how much time they have per week, and whether they are currently employed. Then follow the step-by-step and deliver: the ideal-company profile, a sample company list, a tracking spreadsheet, ready-to-send messages, and the weekly routine. Do not invent market data, salaries, or response rates: if the user needs a number, they check it against real sources.
 
 ## Core concepts
 
@@ -36,7 +36,7 @@ When the user asks for help landing a job, ask first: target role, level, compan
 
 ## Step by step
 
-1. **Define the ideal company.** Role, level, company size and stage, industry, city or remote, employment type (CLT or PJ), compensation floor, and 3 non-negotiables. Write it all down: a vague search produces vague results.
+1. **Define the ideal company.** Role, level, company size and stage, industry, city or remote, employment type (employee or contractor), compensation floor, and 3 non-negotiables. Write it all down: a vague search produces vague results.
 2. **Build the company list.** 30 to 50 companies, each with a written reason. For the first two tiers, find the hiring manager or team lead on LinkedIn.
 3. **Fix the materials first.** Resume and LinkedIn tailored to the target role (use the resume-writer and linkedin-optimizer skills, if available) before any outreach. A broken funnel wastes every good contact.
 4. **Create the tracker.** A simple spreadsheet or board with: company, role, contact, channel, application date, stage, next action, and notes. Review it weekly: a stalled row gets a follow-up or is dropped for good.

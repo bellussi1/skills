@@ -1,8 +1,8 @@
 ---
 name: publication-verification
-description: Pre-publication verification — revalidate numbers in production and check slot, draft, and approval before citing or publishing.
-category: content-and-video
-tags: [content-and-video, publication, fact-checking, quality]
+description: "Pre-publication verification — revalidate numbers in production and check slot, draft, and approval before citing or publishing."
+metadata:
+  tags: "content-and-video fact-checking publication quality"
 ---
 
 # Publication Verification

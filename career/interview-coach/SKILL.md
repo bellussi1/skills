@@ -1,8 +1,8 @@
 ---
 name: interview-coach
-description: Run realistic job interview simulations with structured feedback on answers, delivery, and storytelling. Use when the user wants to practice for an interview or review one they already did.
-category: career
-tags: [career, interview-prep, mock-interviews]
+description: "Run realistic job interview simulations with structured feedback on answers, delivery, and storytelling. Use when the user wants to practice for an interview or review one they already did."
+metadata:
+  tags: "career interview-prep mock-interviews"
 ---
 
 # Interview Coach

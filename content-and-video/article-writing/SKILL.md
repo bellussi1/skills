@@ -1,8 +1,8 @@
 ---
 name: article-writing
-description: Write articles, guides, blog posts, tutorials, and newsletters with a distinctive voice, clear structure, and evidence, without sounding like AI-generated text. Use when someone wants a polished long-form piece with a consistent voice.
-category: content-and-video
-tags: [content-and-video, writing, article-writing, blogging]
+description: "Write articles, guides, blog posts, tutorials, and newsletters with a distinctive voice, clear structure, and evidence, without sounding like AI-generated text. Use when someone wants a polished long-form piece with a consistent voice."
+metadata:
+  tags: "content-and-video article-writing blogging writing"
 ---
 
 # Article Writing

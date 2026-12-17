@@ -1,8 +1,8 @@
 ---
 name: content-engine
-description: Build platform-native content systems (X, LinkedIn, TikTok, YouTube, newsletter, Instagram) and repurpose one source piece across networks. Use when someone asks for posts, threads, scripts, a content calendar, or adapting material for multiple platforms.
-category: content-and-video
-tags: [content-and-video, content-strategy, social-media, repurposing]
+description: "Build platform-native content systems (X, LinkedIn, TikTok, YouTube, newsletter, Instagram) and repurpose one source piece across networks. Use when someone asks for posts, threads, scripts, a content calendar, or adapting material for multiple platforms."
+metadata:
+  tags: "content-and-video content-strategy repurposing social-media"
 ---
 
 # Content Engine
@@ -125,4 +125,4 @@ Before delivering:
 ## Related skills
 
 - Voice profile: build the author's way of writing from real examples. If there is no dedicated skill for it, do it inside this conversation.
-- Per-network distribution and publishing: Muse only writes the drafts. The person publishes and checks.
+- Per-network distribution and publishing: The agent prepares drafts. The person publishes and checks.

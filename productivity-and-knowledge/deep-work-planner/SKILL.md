@@ -1,8 +1,8 @@
 ---
 name: deep-work-planner
-description: Plan and protect deep work: scheduling focus blocks, task selection, shutdown rituals, and measuring depth. Use when important work never gets sustained attention or days fill with shallow tasks.
-category: productivity
-tags: [productivity, deep-work, focus, planning]
+description: "Plan and protect deep work: scheduling focus blocks, task selection, shutdown rituals, and measuring depth. Use when important work never gets sustained attention or days fill with shallow tasks."
+metadata:
+  tags: "productivity deep-work focus planning"
 ---
 
 # Deep Work Planner

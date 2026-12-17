@@ -1,8 +1,8 @@
 ---
 name: translation-pro
-description: Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms.
-category: content-and-video
-tags: [content-and-video, translation, localization]
+description: "Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms."
+metadata:
+  tags: "content-and-video localization translation"
 ---
 
 ## Overview

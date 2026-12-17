@@ -1,8 +1,8 @@
 ---
 name: email-triage
-description: Reach and maintain inbox zero with triage, filters, canned responses, time blocks, and subscription cleanup. Use when email eats your day or your inbox has become a source of anxiety.
-category: productivity
-tags: [productivity, email, inbox-triage, automation]
+description: "Reach and maintain inbox zero with triage, filters, canned responses, time blocks, and subscription cleanup. Use when email eats your day or your inbox has become a source of anxiety."
+metadata:
+  tags: "productivity automation email inbox-triage"
 ---
 
 # Email Triage

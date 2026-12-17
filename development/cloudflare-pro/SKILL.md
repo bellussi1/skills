@@ -1,8 +1,8 @@
 ---
 name: cloudflare-pro
-description: Cloudflare guidance — DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning.
-category: development
-tags: [development, cloudflare, devops, edge-computing, dns]
+description: "Cloudflare guidance — DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning."
+metadata:
+  tags: "development cloudflare devops dns edge-computing"
 ---
 
 ## Overview

@@ -1,8 +1,8 @@
 ---
 name: second-brain
-description: Build a second brain — a trusted external system for capturing, organizing, and refinding everything you learn and need. Use when knowledge is scattered or you want ideas to compound over time.
-category: productivity
-tags: [productivity, second-brain, knowledge-management, note-taking]
+description: "Build a second brain — a trusted external system for capturing, organizing, and refinding everything you learn and need. Use when knowledge is scattered or you want ideas to compound over time."
+metadata:
+  tags: "productivity knowledge-management note-taking second-brain"
 ---
 
 # Second Brain

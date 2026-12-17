@@ -1,22 +1,13 @@
 ---
 name: angular-pro
-description: Idiomatic Angular: standalone components, signals, RxJS patterns, DI, and enterprise structure. Use when writing, reviewing, or structuring Angular applications.
-category: development
-tags: [development, angular, typescript, frontend, rxjs]
+description: "Idiomatic Angular: standalone components, signals, RxJS patterns, DI, and enterprise structure. Use when writing, reviewing, or structuring Angular applications."
+metadata:
+  tags: "development angular frontend rxjs typescript"
 ---
 
 # Angular Pro
 
-## Overview
-
-Modern Angular (v16+) has reinvented itself: **standalone components, signals for fine-grained
-reactivity, and deferred views** — while keeping its enterprise strengths (DI, RxJS, the CLI,
-strong conventions). Professional Angular means embracing the modern idioms (signals over
-unnecessary RxJS, standalone over NgModules for new code), structuring by feature with clear
-boundaries, and using the platform's opinions instead of fighting them.
-
-The through-line: Angular rewards convention — learn its idioms deeply and the framework carries
-the architecture.
+Check the installed Angular and TypeScript versions, workspace targets and neighboring features before selecting APIs. Match the local conventions for templates, styles and tests. Keep feature-specific state close to its consumers.
 
 ## When to use
 

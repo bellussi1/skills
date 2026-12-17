@@ -1,8 +1,8 @@
 ---
 name: ffmpeg-pro
-description: Write FFmpeg commands to convert, compress, trim, subtitle, extract audio, and batch-process videos. Use when someone wants to make a video smaller, change its format, cut a segment without losing quality, or automate a folder of files.
-category: content-and-video
-tags: [content-and-video, ffmpeg, video-production, media-processing]
+description: "Write FFmpeg commands to convert, compress, trim, subtitle, extract audio, and batch-process videos. Use when someone wants to make a video smaller, change its format, cut a segment without losing quality, or automate a folder of files."
+metadata:
+  tags: "content-and-video ffmpeg media-processing video-production"
 ---
 
 # FFmpeg Pro

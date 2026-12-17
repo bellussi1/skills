@@ -1,8 +1,8 @@
 ---
 name: resume-writer
-description: Write, tailor, and review resumes for specific roles with results-focused bullets and recruiter conventions. Use when the user asks to create, improve, or tailor a resume.
-category: career
-tags: [career, resume, job-search, writing]
+description: "Write, tailor, and review resumes for specific roles with results-focused bullets and recruiter conventions. Use when the user asks to create, improve, or tailor a resume."
+metadata:
+  tags: "career job-search resume writing"
 ---
 
 # Resume Writer
@@ -30,7 +30,7 @@ The philosophy: every line has to earn its space by showing results, not just ac
 When the user asks for help with a resume:
 
 1. Ask for the job posting text first. Everything starts from the target.
-2. Collect the background: companies, roles, dates, employment type (CLT, formal employment in Brazil; PJ, contracting; internship; freelance), projects, results, education, courses, and skills.
+2. Collect the background: companies, roles, dates, employment type (employee or contractor), projects, results, education, courses, and skills.
 3. Ask about any missing results, without inventing anything. If the user has no exact number, accept truthful signals of scale.
 4. Write the resume following the step-by-step below.
 5. Also deliver the list of posting keywords that were used and what the user needs to check.

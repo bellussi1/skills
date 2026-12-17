@@ -1,8 +1,8 @@
 ---
 name: latex-pro
-description: LaTeX authoring and automation — documents, templates, and programmatic generation — use for academic papers, reports, and math-heavy docs.
-category: development
-tags: [development, latex, documents, academic-writing]
+description: "LaTeX authoring and automation — documents, templates, and programmatic generation — use for academic papers, reports, and math-heavy docs."
+metadata:
+  tags: "development academic-writing documents latex"
 ---
 
 ## Overview

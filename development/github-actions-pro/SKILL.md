@@ -1,8 +1,8 @@
 ---
 name: github-actions-pro
-description: GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD.
-category: development
-tags: [development, github-actions, ci-cd, devops, automation]
+description: "GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD."
+metadata:
+  tags: "development automation ci-cd devops github-actions"
 ---
 
 ## Overview

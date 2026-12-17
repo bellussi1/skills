@@ -1,8 +1,8 @@
 ---
 name: debugging-pro
-description: Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident.
-category: development
-tags: [development, debugging, quality, troubleshooting]
+description: "Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident."
+metadata:
+  tags: "development debugging quality troubleshooting"
 ---
 
 # Debugging Pro

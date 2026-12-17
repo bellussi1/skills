@@ -1,8 +1,8 @@
 ---
 name: social-media-manager
-description: Plan, create, and manage a social media presence: posting calendar, platform selection, engagement, crisis handling, and results reporting. Use when launching or reorganizing a brand's social channels, building the month's calendar, or fixing stalled engagement.
-category: content-and-video
-tags: [content-and-video, social-media, content-strategy, community-management]
+description: "Plan, create, and manage a social media presence: posting calendar, platform selection, engagement, crisis handling, and results reporting. Use when launching or reorganizing a brand's social channels, building the month's calendar, or fixing stalled engagement."
+metadata:
+  tags: "content-and-video community-management content-strategy social-media"
 ---
 
 # Social Media Manager

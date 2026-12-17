@@ -1,8 +1,8 @@
 ---
 name: salary-negotiator
-description: Prepare for and run salary and compensation-package negotiations, with market research, ready-to-send messages, and a counteroffer strategy. Use when the user receives an offer, wants a raise, or is asked about salary expectations.
-category: career
-tags: [career, salary-negotiation, negotiation]
+description: "Prepare for and run salary and compensation-package negotiations, with market research, ready-to-send messages, and a counteroffer strategy. Use when the user receives an offer, wants a raise, or is asked about salary expectations."
+metadata:
+  tags: "career negotiation salary-negotiation"
 ---
 
 # Salary Negotiator
@@ -23,12 +23,12 @@ Almost every offer can be negotiated, and the first number is rarely the last. E
 
 ## How the AI should apply it
 
-When the user asks for help negotiating, ask first: role, level, city or remote, employment type (CLT, formal employment in Brazil, or PJ, contracting through one's own company), whether there is already a written offer, what it includes, and the deadline. Then follow the step-by-step and deliver: the user's three numbers (ideal, target, and minimum), the answer to the salary-expectations question, the counteroffer text, and responses to the most common objections. Do not invent salary ranges or market data: ask the user to research and bring the data, and work from that.
+When the user asks for help negotiating, ask first: role, level, city or remote, employment type (employee or contractor), whether there is already a written offer, what it includes, and the deadline. Then follow the step-by-step and deliver: the user's three numbers (ideal, target, and minimum), the answer to the salary-expectations question, the counteroffer text, and responses to the most common objections. Do not invent salary ranges or market data: ask the user to research and bring the data, and work from that.
 
 ## Core concepts
 
 - **Avoid giving the first number, if you can.** Faced with "what are your expectations?", one possible answer: "I would prefer to understand the full scope first. What range is budgeted for this role?" Whoever says the number first sets the starting point.
-- **Negotiate the whole package.** Base salary, bonus, profit sharing (PLR in Brazil), equity when there is any, signing bonus, allowances, benefits, remote-work flexibility, start date, title, and the first review date. A "no" on base sometimes becomes a "yes" on another item. CLT and PJ packages are structured differently: compare the net value of each, with an accountant's help if needed.
+- **Negotiate the whole package.** Base salary, bonus, profit sharing, equity when there is any, signing bonus, allowances, benefits, remote-work flexibility, start date, title, and the first review date. A "no" on base sometimes becomes a "yes" on another item. CLT and PJ packages are structured differently: compare the net value of each, with an accountant's help if needed.
 - **Market data is your leverage.** Use conversations with peers, Glassdoor, and other compensation sources you trust, and arrive with a range, not a feeling. Example: "Based on market data for this role and region, I am looking for between X and Y."
 - **Silence is a tool.** After stating your ask, stop talking. The urge to fill the silence with concessions is the most expensive habit in a negotiation.
 - **Get it in writing.** Verbal promises evaporate. Every agreed point, including the start date and review date, must be in the offer or contract before you sign.
