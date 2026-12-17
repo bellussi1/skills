@@ -1,23 +1,28 @@
 ---
 name: frontend-design
-description: "Use when asked to design a new interface or a substantial screen from a product brief."
+description: "Design a responsive interface from content and user tasks. Use for new screens, layout decisions and empty, loading or failure states."
 metadata:
   tags: "design frontend responsive-design visual-design"
 ---
 
-# Frontend Design
+# Frontend design
 
-## Establish the scope
+Collect the primary task, representative content, current tokens and supported devices. If the brief lacks real data, use explicit synthetic extremes. Choose a visual direction that fits the reading task and name the element that should win attention.
 
-Identify the user's next action, real content extremes and the existing design system. Sketch the reading order before choosing components.
+## Design from content pressure
 
-## Work through the task
+1. Write the reading order without layout. Mark which fields must be compared across rows and which can move behind disclosure.
+2. Sketch the narrow view first. Give numeric comparisons stable alignment, headings room to wrap and controls enough space for their full labels.
+3. Expand until a second region can hold meaningful content. Set the transition where the content fits. Avoid device-specific breakpoints without a demonstrated reason.
+4. Reuse type, spacing and color tokens. Spend strong contrast on the primary action and current selection. Use proximity before adding another border or card.
 
-Build a narrow layout first. Define type roles, spacing and contrast using existing tokens. Let the main task determine the dominant region. Reserve explicit space for asynchronous content.
+## Specify behavior before polishing
 
-## Verify and deliver
+For initial loading, keep the page title and stable geometry. For an empty dataset, explain the first action. For zero filtered results, offer a filter reset that preserves unrelated preferences. For a failed refresh, identify stale content and preserve the user's place.
 
-Check long translations, empty and error states, keyboard traversal and zoom. Return the layout rationale, implementation and captures at the widths where the layout changes.
+Compare the DOM order with keyboard navigation. Test [reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html), zoom, focus visibility, long translations and reduced motion. Document exceptions such as genuinely two-dimensional data tables.
+
+Deliver a working layout, viewport evidence, the most consequential compromise and a list of states that were not exercised.
 
 ## Practice case
 
@@ -26,3 +31,5 @@ Check long translations, empty and error states, keyboard traversal and zoom. Re
 For a worked example and a failure to check, see [the review notes](references/example.md).
 
 Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.
+
+Run the [guided exercise](references/lab.md) to test the workflow against a second scenario.

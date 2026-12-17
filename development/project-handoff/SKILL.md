@@ -1,29 +1,30 @@
 ---
 name: project-handoff
-description: "Resume work in an unfamiliar repository or prepare a concise handoff between sessions or agents."
+description: "Prepare or verify a repository handoff by reconciling status notes with current code, local edits, test results and release evidence."
 metadata:
   tags: "development ai-agents documentation git"
 ---
 
 # Project handoff
 
-1. Locate the repository root and read applicable instructions, the README and any existing handoff. Identify the current branch, revision and uncommitted changes. Keep the user's edits intact.
-2. Compare previous claims with the working tree, manifests, tests and recent commits. If a note calls a feature complete but only an interface exists, record the missing implementation and cite the relevant path.
-3. Trace the requested behavior from entry point to observable output. Choose the smallest check that distinguishes the current behavior from the desired one. Inspect scripts before running them.
-4. Update the established handoff when requested or required by the repository. Otherwise return it in chat. Preserve unresolved decisions and remove stale claims only when evidence supersedes them.
+Identify the intended reader, next task and scope. Check repository instructions, current branch, revision, working-tree status and the existing handoff. Read only the files needed to establish the current state. Preserve unrelated edits.
 
-## Return
+## Resolve conflicting evidence
 
-- Goal and current state, with relative paths and a revision if available.
-- Changes made and work already present on arrival.
-- Checks run, results and untested assumptions.
-- Next action, expected observation and any decision that blocks it.
+| Claim | Check | Safe conclusion |
+| --- | --- | --- |
+| Implemented | Trace a reachable path from entry point to behavior | Distinguish code present from a feature wired into the app |
+| Tested | Match command, result and revision | Earlier passes apply only to the covered revision |
+| Released | Look for an authorized release or deployment record | A merged commit alone leaves production unknown |
+| Blocked | Recheck the prerequisite without side effects | State the precise missing input and independent work still possible |
 
-Omit credentials, local absolute paths, personal details and raw logs. Never mark a planned change as shipped.
+Separate inherited edits from work completed in the current session. If a file is dirty and its changes affect the result, describe the relevant diff alongside the revision. Avoid assigning authorship from timestamps.
 
-## Additional checks
+## Make resumption cheap
 
-Run a cold-start check. A reader with only the handoff should be able to locate the change, identify the last verified revision and reproduce the next check. Mark environment-dependent commands and provide a fallback when an agent-specific tool is unavailable.
+Write one concrete next step with its working directory, prerequisites, expected observation and fallback. Include relative paths, the latest meaningful failure and open decisions. Remove machine-specific paths and personal details. If the next agent lacks a tool, provide a portable check or identify what cannot be reproduced.
+
+Update the established status file only when authorized or required by the repository. Otherwise return the handoff in chat. Ask whether a reader starting from this text can distinguish what is done, what is only planned and what they must verify next.
 
 ## Practice case
 
@@ -32,3 +33,5 @@ Run a cold-start check. A reader with only the handoff should be able to locate 
 For a worked example and a failure to check, see [the review notes](references/example.md).
 
 Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.
+
+Run the [guided exercise](references/lab.md) to test the workflow against a second scenario.

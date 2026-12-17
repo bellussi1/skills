@@ -72,12 +72,15 @@ def main():
     readme = ROOT / "README.md"
     intro, rest = readme.read_text(encoding="utf8").split("\n## Index\n")
     _, license_text = rest.split("\n## License\n")
-    sections = [intro.rstrip(), "## Index"]
+    intro = re.sub(r"\*\*\d+ skills across \d+ categories\.\*\*",
+                   f"**{len(seen)} skills across {len(GROUPS)} categories.**", intro)
+    sections = [intro.rstrip(), "## Index", "Expand a category to browse its skills."]
     for title, tag in GROUPS.values():
         rows = groups[tag]
         if not rows:
             raise ValueError(f"Empty category: {tag}")
-        sections.extend([f"### {title} ({len(rows)})", "\n".join(rows)])
+        sections.extend([f"<details>\n<summary><strong>{title}</strong> · {len(rows)}</summary>",
+                         "\n".join(rows), "</details>"])
     sections.append("## License\n" + license_text.rstrip())
     lines = ["# Tag index", "", "Generated from [skill metadata](README.md#tag-standard).", ""]
     for tag, links in sorted(index.items()):

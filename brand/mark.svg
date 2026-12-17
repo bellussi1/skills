@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -30 420 420"><title>Agent Skills</title><g stroke="#101C22" stroke-width="5" stroke-linejoin="round">
+<path fill="#67D9C2" d="M0 238 194 141 388 238v22l-194 97L0 260Z"/>
+<path fill="#198D85" d="M194 335 388 238v22l-194 97Z"/>
+<path fill="#DFEEE4" d="M0 169 194 72 388 169v22l-194 97L0 191Z"/>
+<path fill="#8FAFA8" d="M194 266 388 169v22l-194 97Z"/>
+<path fill="#FF774D" d="M0 100 194 3 388 100v22l-194 97L0 122Z"/>
+<path fill="#CE4824" d="M194 197 388 100v22l-194 97Z"/>
+<path d="m160 65-67 34 67 34m68-68 67 34-67 34m-47 12 26-91" fill="none" stroke-width="15"/>
+</g></svg>

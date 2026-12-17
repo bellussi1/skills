@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title">
+<title id="title">Agent Skills by Bellussi — Open-source workflows for AI agents</title>
+<defs>
+  <pattern id="grid" width="32" height="16" patternUnits="userSpaceOnUse">
+    <path d="M0 0 32 16M0 16 32 0" stroke="#395056" stroke-width=".8"/>
+  </pattern>
+  <linearGradient id="fade"><stop stop-color="#101C22"/><stop offset=".8" stop-color="#101C22" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1280" height="420" rx="22" fill="#101C22"/>
+<rect x="600" width="660" y="20" height="380" fill="url(#grid)"/>
+<rect x="600" width="660" y="20" height="380" fill="url(#fade)"/>
+<g transform="translate(786 32)"><g stroke="#101C22" stroke-width="5" stroke-linejoin="round">
+<path fill="#67D9C2" d="M0 238 194 141 388 238v22l-194 97L0 260Z"/>
+<path fill="#198D85" d="M194 335 388 238v22l-194 97Z"/>
+<path fill="#DFEEE4" d="M0 169 194 72 388 169v22l-194 97L0 191Z"/>
+<path fill="#8FAFA8" d="M194 266 388 169v22l-194 97Z"/>
+<path fill="#FF774D" d="M0 100 194 3 388 100v22l-194 97L0 122Z"/>
+<path fill="#CE4824" d="M194 197 388 100v22l-194 97Z"/>
+<path d="m160 65-67 34 67 34m68-68 67 34-67 34m-47 12 26-91" fill="none" stroke-width="15"/>
+</g></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#67D9C2" font-size="23" font-weight="bold" letter-spacing="4">
+<path d="M68 82h32v7H68zM68 95h21v7H68z" fill="#FF774D"/>
+<text x="118" y="101">BELLUSSI</text></g>
+<text x="61" y="237" fill="#FAF8EF" font-size="124" letter-spacing="-6" font-weight="bold">Agent Skills</text>
+<text x="69" y="311" fill="#BFD5D4" font-size="33">Open-source workflows for AI agents</text>
+</g></svg>

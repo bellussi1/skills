@@ -1,23 +1,27 @@
 ---
 name: ui-humanizer
-description: "Use when asked to review an existing interface for generic styling, confusing hierarchy and unnecessary friction."
+description: "Audit an existing interface for hierarchy, ambiguous actions and unnecessary friction. Return prioritized fixes and before-and-after checks."
 metadata:
   tags: "design frontend usability visual-design"
 ---
 
-# UI Humanizer
+# UI humanizer
 
-## Establish the scope
+Use this review on an existing screen. Keep brand constraints, business rules and familiar interaction patterns intact. Start with a task and a screenshot or runnable view. Label inferred behavior when only a screenshot is available.
 
-Capture a baseline at the affected viewport. Ask what the user should notice first and trace the shortest path to that outcome.
+## Audit in task order
 
-## Work through the task
+1. Identify the entry point, expected decision and visible success state. Write down what the strongest visual element currently asks the user to do.
+2. Trace the path by keyboard and pointer. Mark ambiguous labels, duplicate controls, misleading status indicators and lost focus.
+3. Remove one decorative layer at a time in a working copy. If spacing already groups related information, test whether an extra panel adds meaning.
+4. Replace vague copy with object-specific verbs. Include consequences before destructive actions. Preserve necessary legal or domain terms.
+5. Stress-test loading, failure, disabled states, long values and narrow widths. Check for collisions after changing font weight or copy length.
 
-Rank issues by failed task, misleading affordance and visual noise. Change one hierarchy variable at a time. Reuse existing tokens and replace vague labels with specific verbs.
+## Prioritize findings
 
-## Verify and deliver
+Blockers prevent task completion. High-impact issues cause a wrong choice or expose hidden cost. Lower-priority issues add effort or create inconsistent rhythm. Keep preferences separate from observed defects.
 
-Compare before and after at identical widths, including hover, focus, disabled and loading states. Return annotated findings and a minimal patch.
+Report each finding as location, evidence, affected task, proposed change and retest. Compare identical data at identical viewport sizes. Avoid claiming faster completion without a timed comparison.
 
 ## Practice case
 
@@ -26,3 +30,5 @@ Compare before and after at identical widths, including hover, focus, disabled a
 For a worked example and a failure to check, see [the review notes](references/example.md).
 
 Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.
+
+Run the [guided exercise](references/lab.md) to test the workflow against a second scenario.
