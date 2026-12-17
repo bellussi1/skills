@@ -12,6 +12,8 @@
 
 ## Install
 
+**[Copy a prompt for your agent](https://skills.bellussi.dev/)** to get project-specific recommendations or select a single skill.
+
 Start with one skill. Run this in your project and choose your agent in the installer.
 
 ```sh

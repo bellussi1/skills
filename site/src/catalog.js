@@ -1,0 +1,29 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+export const repo = 'https://github.com/bellussi1/skills';
+export const guide = 'https://skills.bellussi.dev/install.md';
+const root = resolve('..');
+const read = path => readFileSync(resolve(root, path), 'utf8');
+const featured = read('README.md').split('## Featured skills')[1].split('## Choose')[0];
+const categories = readdirSync(root, {withFileTypes:true})
+  .filter(entry => entry.isDirectory() && !entry.name.startsWith('.') && entry.name !== 'site');
+
+export const skills = categories.flatMap(({name:category}) =>
+  readdirSync(resolve(root,category), {withFileTypes:true})
+    .filter(entry => entry.isDirectory())
+    .flatMap(({name}) => {
+      const folder = category + '/' + name;
+      if (!readdirSync(resolve(root,folder)).includes('SKILL.md')) return [];
+      const header = read(folder + '/SKILL.md').split('\n---')[0];
+      const description = JSON.parse(header.match(/^description: (.+)$/m)[1]);
+      const tags = header.match(/tags: "([^"]+)"/)[1];
+      const order = featured.indexOf('(' + folder + '/SKILL.md)');
+      return [{name,folder,description,tags,order:order < 0 ? Infinity : order}];
+    })
+).sort((a,b) => a.order - b.order || a.name.localeCompare(b.name));
+
+export const prompt = 'Read ' + guide + ' and recommend up to three skills for this project. Ask me which to install, then verify the installation.';
+export function install(name) {
+  return 'Install the ' + name + ' skill from ' + repo + ' for this project only. Follow ' + guide + ' and verify the installation.';
+}

@@ -1,0 +1,105 @@
+---
+import '@fontsource-variable/manrope';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import {repo, skills, prompt, install} from '../catalog.js';
+import '../style.css';
+const title = 'Agent Skills by Bellussi';
+const description = 'Copy a prompt to let your AI agent recommend and install skills for your project. Browse the complete open-source collection.';
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{title}</title>
+  <meta name="description" content={description}/>
+  <link rel="icon" href="/mark.svg"/>
+  <link rel="canonical" href={Astro.site}/>
+  <link rel="alternate" type="text/markdown" href="/install.md" title="Agent installation guide"/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:image" content={new URL('/social.png', Astro.site)}/>
+  <meta name="twitter:card" content="summary_large_image"/>
+</head>
+<body>
+  <header><a href="/" class="brand"><img src="/mark.svg" width="36" height="36" alt=""/>Bellussi</a>
+    <a href={repo}>GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section>
+      <h1>Agent Skills<span>.</span></h1>
+      <p>Paste this prompt into your coding agent. It’ll suggest skills for your project and install only the ones you choose.</p>
+      <div class="prompt">
+        <code>{prompt}</code>
+        <button data-copy={prompt}>Copy prompt</button>
+      </div>
+      <div class="links"><a href="/install.md">Instructions for agents</a><a href={repo+'#install'}>Install manually ↗</a></div>
+    </section>
+    <div class="toolbar">
+      <h2>Browse skills <small id="total">{skills.length}</small></h2>
+      <label>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+        <input type="search" placeholder="Search skills" aria-label="Search skills"/>
+      </label>
+    </div>
+    <ul>
+      {skills.map(s=><li data-tags={s.tags}>
+        <div><a href={repo+'/tree/main/'+s.folder}>{s.name}</a>
+        <p>{s.description}</p></div>
+        <button data-copy={install(s.name)} aria-label={'Copy install prompt for '+s.name}>Copy prompt</button>
+      </li>)}
+    </ul>
+    <p id="empty" hidden>No matches. Try a different skill name or topic.</p>
+    <button id="more" hidden>Show all skills</button>
+    <div id="status" role="status"></div>
+    <dialog><form method="dialog"><label for="manual">Copy this prompt</label><textarea id="manual" readonly rows="7"></textarea><button>Close</button></form></dialog>
+  </main>
+  <footer><a href={repo}>bellussi1/skills</a><a href={repo+'/blob/main/LICENSE'}>License ↗</a></footer>
+  <script>
+    const rows = Array.from(document.querySelectorAll('li'));
+    const search = document.querySelector('input')!;
+    const more = document.querySelector<HTMLButtonElement>('#more')!;
+    const status = document.querySelector('#status')!;
+    const dialog = document.querySelector('dialog')!;
+    const terms = rows.map(row => (row.dataset.tags+' '+row.querySelector('div')!.textContent).toLowerCase());
+    function filter() {
+      const query = search.value.toLowerCase().trim().split(/\s+/);
+      let count = 0;
+      rows.forEach((row,i) => {
+        const match = query.every(word => terms[i].includes(word));
+        if (match) count++;
+        row.hidden = !match || (!query[0] && count > 10);
+      });
+      more.hidden = !!query[0] || count <= 10;
+      document.querySelector('#total')!.textContent = String(count);
+      document.querySelector<HTMLElement>('#empty')!.hidden = count > 0;
+    }
+    search.addEventListener('input',filter);
+    filter();
+    more.onclick = () => {
+      rows.forEach(row => row.hidden = false);
+      more.hidden = true;
+      rows[10]?.querySelector('a')?.focus({preventScroll:true});
+    };
+    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy]')) {
+      const original = button.textContent;
+      let restore: number;
+      button.onclick = async () => {
+        const text = button.dataset.copy!;
+        try {
+          await navigator.clipboard.writeText(text);
+          status.textContent = 'Prompt copied to clipboard.';
+          button.textContent = 'Copied!';
+          clearTimeout(restore);
+          restore = window.setTimeout(() => {button.textContent = original;status.textContent = '';},2000);
+        } catch {
+          const field = dialog.querySelector('textarea')!;
+          field.value = text;
+          dialog.showModal();
+          field.select();
+        }
+      };
+    }
+  </script>
+</body>
+</html>

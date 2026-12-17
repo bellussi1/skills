@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skills.bellussi.dev/sitemap-index.xml

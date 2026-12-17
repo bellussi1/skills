@@ -59,7 +59,9 @@ def main():
     groups = defaultdict(list)
     index = defaultdict(list)
     seen = set()
-    for path in sorted(ROOT.rglob("SKILL.md"), key=lambda p: p.parent.name):
+    paths = (path for folder in ROOT.iterdir() if folder.is_dir()
+             and folder.name not in {".git", "site"} for path in folder.rglob("SKILL.md"))
+    for path in sorted(paths, key=lambda p: p.parent.name):
         name, description, tags = read_skill(path)
         if name in seen:
             raise ValueError(f"Duplicate skill: {name}")
