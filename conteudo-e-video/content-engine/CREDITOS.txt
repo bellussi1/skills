@@ -1,0 +1,17 @@
+CRÉDITOS
+========
+
+Skill original: content-engine
+Autor: Affaan Mustafa
+Página do autor/projeto: https://github.com/affaan-m/ECC
+Cópia usada (awesome-muse-skills): https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/content-engine
+Origem: importada pelo awesome-muse-skills
+Licença: MIT (texto completo no arquivo LICENSE)
+
+O QUE MUDAMOS
+- SKILL.md: adaptação para o português do Brasil, com exemplos brasileiros. O método é o do original.
+- SKILL-original.md: o texto original, sem mudanças.
+- COMO-USAR-NO-MUSE.md: guia novo, escrito por nós.
+
+Adaptação e guia: Matheus Celtic, https://matheusceltic.com/muse/skills/ideias-de-conteudo-com-ia/ (04/12/2026).
+Esta adaptação segue a mesma licença do original.

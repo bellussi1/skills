@@ -1,0 +1,16 @@
+CRÉDITOS
+========
+
+Skill original: job-search-strategist
+Autor: colaboradores do awesome-muse-skills
+Página do autor/projeto: https://github.com/aicodedecode/awesome-muse-skills
+Cópia usada (awesome-muse-skills): https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/job-search-strategist
+Licença: MIT (texto completo no arquivo LICENSE)
+
+O QUE MUDAMOS
+- SKILL.md: adaptação para o português do Brasil, com exemplos brasileiros. O método é o do original.
+- SKILL-original.md: o texto original, sem mudanças.
+- COMO-USAR-NO-MUSE.md: guia novo, escrito por nós.
+
+Adaptação e guia: Matheus Celtic, https://matheusceltic.com/muse/skills/como-conseguir-emprego-com-ia/ (04/12/2026).
+Esta adaptação segue a mesma licença do original.
