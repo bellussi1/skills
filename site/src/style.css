@@ -40,9 +40,21 @@ footer {margin-top:64px;padding:24px 0;border-top:1px solid var(--line);font-siz
 #empty {padding:24px 0}
 dialog {max-width:min(90vw,500px);border:none;border-radius:12px;padding:24px}
 textarea {width:100%;margin:16px 0}
+.bundles {padding:0 0 36px}
+.bundles h2 {margin-bottom:16px}
+.bundle-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bundle-card {border:1px solid var(--line);border-radius:12px;padding:18px;background:white;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.bundle-card h3 {margin:0;font-size:17px;letter-spacing:-.02em}
+.bundle-card p {margin:6px 0 8px;font-size:14px;color:var(--muted)}
+.bundle-card small {margin:0;display:block;font-size:12px;color:#096658}
+.bundle-card button {align-self:flex-start}
+.filters {display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 8px}
+.filter {min-width:0;min-height:36px;padding:6px 12px;font-size:13px;border-radius:999px}
+.filter[aria-pressed="true"] {background:#101c22;color:#f4faf8;border-color:#101c22}
 @media(max-width:640px){
   body {padding:0 20px}
   header {height:68px}
+  .bundle-grid {grid-template-columns:1fr}
   .prompt,li,.toolbar {flex-direction:column;align-items:stretch;gap:16px}
   .prompt {padding:18px}
   code {font-size:13px}

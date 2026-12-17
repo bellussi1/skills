@@ -1,0 +1,127 @@
+{
+  "name": "bellussi-skills",
+  "owner": {
+    "name": "Bellussi",
+    "url": "https://github.com/bellussi1"
+  },
+  "metadata": {
+    "description": "Open-source agent skills for software engineering, frontend design and AI workflows."
+  },
+  "plugins": [
+    {
+      "name": "angular-cloudflare",
+      "description": "Typed Angular apps, RxJS concurrency, edge workers and Playwright E2E.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./development/angular-pro",
+        "./development/rxjs-pro",
+        "./development/typescript-pro",
+        "./development/cloudflare-pro",
+        "./development/playwright-pro"
+      ]
+    },
+    {
+      "name": "frontend-craft",
+      "description": "Responsive layout, visual hierarchy, interruptible motion and WCAG checks.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./design/frontend-design",
+        "./design/ui-humanizer",
+        "./design/motion-design",
+        "./development/accessibility-design-checker",
+        "./development/tailwind-pro"
+      ]
+    },
+    {
+      "name": "ai-agent-ops",
+      "description": "Context budgets, implementation plans, multi-agent contracts and handoffs.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./ai-and-agents/context-management",
+        "./ai-and-agents/implementation-planning",
+        "./ai-and-agents/multi-agent-coordination",
+        "./ai-and-agents/token-audit",
+        "./development/project-handoff"
+      ]
+    },
+    {
+      "name": "release-and-qa",
+      "description": "Code review, root-cause debugging, TDD, CI hardening and release notes.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./development/code-review-pro",
+        "./development/debugging-pro",
+        "./development/test-driven-development",
+        "./development/verification-before-completion",
+        "./development/github-actions-pro",
+        "./development/changelog-generator"
+      ]
+    },
+    {
+      "name": "all-skills",
+      "description": "Complete catalog of 54 agent skills.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./development/accessibility-design-checker",
+        "./seo-and-marketing/aeo-geo",
+        "./development/angular-pro",
+        "./content-and-video/animated-curiosity-shorts",
+        "./development/architecture-review",
+        "./development/astro-pro",
+        "./development/changelog-generator",
+        "./development/cloudflare-pro",
+        "./development/code-review-pro",
+        "./ai-and-agents/context-management",
+        "./development/debugging-pro",
+        "./development/docker-pro",
+        "./development/epub-pro",
+        "./design/frontend-design",
+        "./development/git-pro",
+        "./development/git-worktrees",
+        "./development/github-actions-pro",
+        "./design/image-generation",
+        "./ai-and-agents/implementation-planning",
+        "./development/latex-pro",
+        "./productivity-and-knowledge/meeting-notes-ai",
+        "./design/motion-design",
+        "./ai-and-agents/multi-agent-coordination",
+        "./development/nextjs-pro",
+        "./productivity-and-knowledge/obsidian-pro",
+        "./development/ollama-local",
+        "./seo-and-marketing/personal-branding",
+        "./development/playwright-pro",
+        "./career/portfolio-builder",
+        "./development/project-handoff",
+        "./development/project-onboarding",
+        "./productivity-and-knowledge/prompt-engineer",
+        "./content-and-video/publication-verification",
+        "./development/pull-request-feedback",
+        "./development/react-pro",
+        "./development/release-pro",
+        "./development/rxjs-pro",
+        "./development/sass-pro",
+        "./seo-and-marketing/seo-site-auditor",
+        "./productivity-and-knowledge/skill-creator",
+        "./productivity-and-knowledge/spreadsheet-analysis",
+        "./development/supabase-access-review",
+        "./development/tailwind-pro",
+        "./career/technical-interview-prep",
+        "./content-and-video/technical-writing",
+        "./development/test-driven-development",
+        "./development/testing-pro",
+        "./ai-and-agents/token-audit",
+        "./content-and-video/translation-pro",
+        "./development/typescript-pro",
+        "./design/ui-humanizer",
+        "./development/verification-before-completion",
+        "./development/web-research-and-extraction",
+        "./development/windows-development"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "angular-cloudflare",
+    "title": "Angular & Cloudflare",
+    "summary": "Typed Angular apps, RxJS concurrency, edge workers and Playwright E2E.",
+    "skills": [
+      "angular-pro",
+      "rxjs-pro",
+      "typescript-pro",
+      "cloudflare-pro",
+      "playwright-pro"
+    ]
+  },
+  {
+    "id": "frontend-craft",
+    "title": "Frontend craft",
+    "summary": "Responsive layout, visual hierarchy, interruptible motion and WCAG checks.",
+    "skills": [
+      "frontend-design",
+      "ui-humanizer",
+      "motion-design",
+      "accessibility-design-checker",
+      "tailwind-pro"
+    ]
+  },
+  {
+    "id": "ai-agent-ops",
+    "title": "AI agent workflows",
+    "summary": "Context budgets, implementation plans, multi-agent contracts and handoffs.",
+    "skills": [
+      "context-management",
+      "implementation-planning",
+      "multi-agent-coordination",
+      "token-audit",
+      "project-handoff"
+    ]
+  },
+  {
+    "id": "release-and-qa",
+    "title": "Release & QA",
+    "summary": "Code review, root-cause debugging, TDD, CI hardening and release notes.",
+    "skills": [
+      "code-review-pro",
+      "debugging-pro",
+      "test-driven-development",
+      "verification-before-completion",
+      "github-actions-pro",
+      "changelog-generator"
+    ]
+  }
+]

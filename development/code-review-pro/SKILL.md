@@ -104,3 +104,5 @@ Order findings by impact and likelihood. For each, provide a file and line, trig
 For a worked example and a failure to check, see [the review notes](references/example.md).
 
 Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.
+
+Run the [guided exercise](references/lab.md) and use the [worksheet](assets/worksheet.md) to verify the workflow.

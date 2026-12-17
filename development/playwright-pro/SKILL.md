@@ -90,3 +90,5 @@ from a trace beats re-running and hoping.
 > A save test passes locally but fails under CI latency.
 
 For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Run the [guided exercise](references/lab.md) and use the [worksheet](assets/worksheet.md) to verify the workflow.

@@ -1,7 +1,7 @@
 ---
 import '@fontsource-variable/manrope';
 import '@fontsource/ibm-plex-mono/latin-400.css';
-import {repo, skills, prompt, install} from '../catalog.js';
+import {repo, skills, bundles, categoryList, prompt, install, installBundle} from '../catalog.js';
 import '../style.css';
 const title = 'Agent Skills by Bellussi';
 const description = 'Copy a prompt to let your AI agent recommend and install skills for your project. Browse the complete open-source collection.';
@@ -35,6 +35,19 @@ const description = 'Copy a prompt to let your AI agent recommend and install sk
       </div>
       <div class="links"><a href="/install.md">Instructions for agents</a><a href={repo+'#install'}>Install manually ↗</a></div>
     </section>
+    <section class="bundles">
+      <h2>Starter bundles</h2>
+      <div class="bundle-grid">
+        {bundles.map(b => <article class="bundle-card">
+          <div>
+            <h3>{b.title}</h3>
+            <p>{b.summary}</p>
+            <small>{b.skills.join(' · ')}</small>
+          </div>
+          <button data-copy={installBundle(b)} aria-label={'Copy install prompt for ' + b.title}>Copy prompt</button>
+        </article>)}
+      </div>
+    </section>
     <div class="toolbar">
       <h2>Browse skills <small id="total">{skills.length}</small></h2>
       <label>
@@ -42,8 +55,12 @@ const description = 'Copy a prompt to let your AI agent recommend and install sk
         <input type="search" placeholder="Search skills" aria-label="Search skills"/>
       </label>
     </div>
-    <ul>
-      {skills.map(s=><li data-tags={s.tags}>
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button type="button" class="filter" data-cat="" aria-pressed="true">All</button>
+      {categoryList.map(c => <button type="button" class="filter" data-cat={c.id} aria-pressed="false">{c.label}</button>)}
+    </div>
+    <ul class="skills">
+      {skills.map(s=><li data-tags={s.tags} data-cat={s.category}>
         <div><a href={repo+'/tree/main/'+s.folder}>{s.name}</a>
         <p>{s.description}</p></div>
         <button data-copy={install(s.name)} aria-label={'Copy install prompt for '+s.name}>Copy prompt</button>
@@ -56,24 +73,34 @@ const description = 'Copy a prompt to let your AI agent recommend and install sk
   </main>
   <footer><a href={repo}>bellussi1/skills</a><a href={repo+'/blob/main/LICENSE'}>License ↗</a></footer>
   <script>
-    const rows = Array.from(document.querySelectorAll('li'));
+    const rows = Array.from(document.querySelectorAll('ul.skills > li'));
     const search = document.querySelector('input')!;
+    const filters = Array.from(document.querySelectorAll<HTMLButtonElement>('.filter'));
     const more = document.querySelector<HTMLButtonElement>('#more')!;
     const status = document.querySelector('#status')!;
     const dialog = document.querySelector('dialog')!;
     const terms = rows.map(row => (row.dataset.tags+' '+row.querySelector('div')!.textContent).toLowerCase());
+    let activeCat = '';
     function filter() {
       const query = search.value.toLowerCase().trim().split(/\s+/);
       let count = 0;
       rows.forEach((row,i) => {
-        const match = query.every(word => terms[i].includes(word));
+        const catOk = !activeCat || row.dataset.cat === activeCat;
+        const match = catOk && query.every(word => terms[i].includes(word));
         if (match) count++;
-        row.hidden = !match || (!query[0] && count > 10);
+        row.hidden = !match || (!query[0] && !activeCat && count > 10);
       });
-      more.hidden = !!query[0] || count <= 10;
+      more.hidden = !!query[0] || !!activeCat || count <= 10;
       document.querySelector('#total')!.textContent = String(count);
       document.querySelector<HTMLElement>('#empty')!.hidden = count > 0;
     }
+    filters.forEach(btn => {
+      btn.onclick = () => {
+        activeCat = btn.dataset.cat || '';
+        filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        filter();
+      };
+    });
     search.addEventListener('input',filter);
     filter();
     more.onclick = () => {

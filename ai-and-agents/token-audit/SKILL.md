@@ -34,3 +34,5 @@ Return a compact, priority-ranked list of changes with the expected source of wa
 > Audit a coding agent session that runs out of context after three turns on a small TypeScript fix.
 
 For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Run the [guided exercise](references/lab.md) and use the [worksheet](assets/worksheet.md) to verify the workflow.

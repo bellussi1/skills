@@ -36,6 +36,8 @@ def read_skill(path):
     folder, name, _ = path.relative_to(ROOT).parts
     category = GROUPS[folder][1]
     text = path.read_text(encoding="utf8")
+    if "\r" in text:
+        raise ValueError(f"CRLF line endings in {path}")
     header, body = text.split("\n---\n", 1)
     match = re.fullmatch(
         r'---\nname: (.+)\ndescription: (".+")\nmetadata:\n  tags: "([^"]+)"', header
@@ -43,7 +45,7 @@ def read_skill(path):
     if not match or match[1] != name or not re.fullmatch(SLUG, name) or len(name) > 64:
         raise ValueError(f"Invalid header or directory name in {path}")
     description = json.loads(match[2])
-    if not description.strip() or len(description) > 1024 or not body.strip():
+    if not description.strip() or len(description) > 250 or not body.strip():
         raise ValueError(f"Invalid description or empty body in {path}")
     tags = match[3].split(" ")
     allowed = ALLOWED_TAGS | {tag for _, tag in GROUPS.values()}
@@ -65,6 +67,8 @@ def read_skill(path):
         target = (path.parent / url).resolve()
         if not target.is_relative_to(path.parent.resolve()) or not target.is_file():
             raise ValueError(f"Invalid resource {url} in {path}")
+    if len([line for line in body.splitlines() if line.strip()]) < 10:
+        raise ValueError(f"Thin body in {path}")
     return name, description, tags
 
 
@@ -74,18 +78,50 @@ def main():
     args = parser.parse_args()
     groups = defaultdict(list)
     index = defaultdict(list)
-    seen = set()
+    seen = {}
     paths = (path for folder in ROOT.iterdir() if folder.is_dir()
-             and folder.name not in {".git", "site"} for path in folder.rglob("SKILL.md"))
+             and folder.name not in {".git", ".claude-plugin", "site"} for path in folder.rglob("SKILL.md"))
     for path in sorted(paths, key=lambda p: p.parent.name):
         name, description, tags = read_skill(path)
         if name in seen:
             raise ValueError(f"Duplicate skill: {name}")
-        seen.add(name)
+        rel_dir = path.parent.relative_to(ROOT).as_posix()
+        seen[name] = f"./{rel_dir}"
         link = f"[{name}]({path.relative_to(ROOT).as_posix()})"
         groups[tags[0]].append(f"- {link} — {description}")
         for tag in tags:
             index[tag].append(link)
+
+    bundles = json.loads((ROOT / "bundles.json").read_text(encoding="utf8"))
+    plugins = []
+    for bundle in bundles:
+        missing = [s for s in bundle["skills"] if s not in seen]
+        if missing:
+            raise ValueError(f"Unknown skills in bundle {bundle['id']}: {missing}")
+        plugins.append({
+            "name": bundle["id"],
+            "description": bundle["summary"],
+            "source": "./",
+            "strict": False,
+            "skills": [seen[s] for s in bundle["skills"]],
+        })
+    plugins.append({
+        "name": "all-skills",
+        "description": f"Complete catalog of {len(seen)} agent skills.",
+        "source": "./",
+        "strict": False,
+        "skills": [seen[k] for k in sorted(seen)],
+    })
+    marketplace = {
+        "name": "bellussi-skills",
+        "owner": {"name": "Bellussi", "url": "https://github.com/bellussi1"},
+        "metadata": {
+            "description": "Open-source agent skills for software engineering, frontend design and AI workflows."
+        },
+        "plugins": plugins,
+    }
+    marketplace_path = ROOT / ".claude-plugin/marketplace.json"
+    marketplace_path.parent.mkdir(exist_ok=True)
 
     readme = ROOT / "README.md"
     intro, rest = readme.read_text(encoding="utf8").split("\n## Index\n")
@@ -103,12 +139,17 @@ def main():
     lines = ["# Tag index", "", "Generated from [skill metadata](README.md#tag-standard).", ""]
     for tag, links in sorted(index.items()):
         lines.append(f"- **{tag}** ({len(links)}): " + ", ".join(links))
-    for path, content in [(readme, "\n\n".join(sections)), (ROOT / "TAGS.md", "\n".join(lines))]:
+    targets = [
+        (readme, "\n\n".join(sections) + "\n"),
+        (ROOT / "TAGS.md", "\n".join(lines) + "\n"),
+        (marketplace_path, json.dumps(marketplace, indent=2) + "\n"),
+    ]
+    for path, content in targets:
         if args.check:
-            if path.read_text(encoding="utf8") != content + "\n":
+            if path.read_text(encoding="utf8") != content:
                 raise SystemExit(f"Stale {path.name}. Run python scripts/catalog.py")
         else:
-            path.write_text(content + "\n", encoding="utf8")
+            path.write_text(content, encoding="utf8", newline="\n")
     print(f"{len(seen)} skills, {len(index)} tags")
 
 

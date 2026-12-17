@@ -1,5 +1,7 @@
-# code-review-pro worksheet
+# Code review worksheet
 
-| Severity | File and line | Trigger | Consequence | Confidence | Regression test |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |
+| Severity | Location | Finding | Evidence / reproduction | Suggested fix |
+| --- | --- | --- | --- | --- |
+| Blocker | | | | |
+| Major | | | | |
+| Minor | | | | |

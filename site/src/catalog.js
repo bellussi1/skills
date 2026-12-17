@@ -9,6 +9,22 @@ const featured = read('README.md').split('## Featured skills')[1].split('## Choo
 const categories = readdirSync(root, {withFileTypes:true})
   .filter(entry => entry.isDirectory() && !entry.name.startsWith('.') && entry.name !== 'site');
 
+const categoryLabels = {
+  'design': 'Design',
+  'ai-and-agents': 'AI & Agents',
+  'development': 'Development',
+  'content-and-video': 'Content',
+  'seo-and-marketing': 'SEO',
+  'career': 'Career',
+  'productivity-and-knowledge': 'Productivity',
+};
+
+export const bundles = JSON.parse(read('bundles.json'));
+export const categoryList = categories.map(({name}) => ({
+  id: name,
+  label: categoryLabels[name] || name,
+}));
+
 export const skills = categories.flatMap(({name:category}) =>
   readdirSync(resolve(root,category), {withFileTypes:true})
     .filter(entry => entry.isDirectory())
@@ -19,11 +35,14 @@ export const skills = categories.flatMap(({name:category}) =>
       const description = JSON.parse(header.match(/^description: (.+)$/m)[1]);
       const tags = header.match(/tags: "([^"]+)"/)[1];
       const order = featured.indexOf('(' + folder + '/SKILL.md)');
-      return [{name,folder,description,tags,order:order < 0 ? Infinity : order}];
+      return [{name,category,folder,description,tags,order:order < 0 ? Infinity : order}];
     })
 ).sort((a,b) => a.order - b.order || a.name.localeCompare(b.name));
 
 export const prompt = 'Read ' + guide + ' and recommend up to three skills for this project. Ask me which to install, then verify the installation.';
 export function install(name) {
   return 'Install the ' + name + ' skill from ' + repo + ' for this project only. Follow ' + guide + ' and verify the installation.';
+}
+export function installBundle(bundle) {
+  return 'Install the ' + bundle.skills.join(', ') + ' skills from ' + repo + ' for this project only. Follow ' + guide + ' and verify each installation.';
 }

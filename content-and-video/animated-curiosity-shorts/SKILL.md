@@ -7,12 +7,26 @@ metadata:
 
 # Animated curiosity shorts
 
-1. Identify the audience, language, runtime and platform. Use the supplied visual direction. If unspecified, suggest a simple style that can be produced with the available assets.
-2. Write the central claim in one sentence. Check its source, units, date and exceptions. If the surprising part depends on a misleading comparison, change the hook.
-3. Draft a timed shot list with columns for narration, visible action, on-screen text and evidence. Start with the question, demonstrate the mechanism and end with the answer. Label illustrative reconstructions.
-4. Read the script aloud and retime shots to the actual recording. Cut secondary claims before speeding up narration. Preserve object scale, lighting and screen direction across cuts.
-5. Check caption timing, line breaks and overlay clearance on a phone-sized preview. Watch once muted and listen once without images. Both passes should convey the answer.
-6. Deliver the script, shot list, source links and outstanding rights or production checks. Distinguish a plan from an exported video. Get explicit approval before paid generation or publication.
+Build a tight 10–45 second visual explainer around one verifiable mechanism or fact. Never pad a weak claim with flashy transitions.
+
+## Establish the claim and scope
+
+1. Identify the audience, language, target runtime and platform aspect ratio (9:16 vertical, 16:9 or 1:1).
+2. State the central claim in one sentence and verify its source, units, date and edge-case exceptions. If the hook relies on a misleading comparison, replace the hook.
+3. Choose a visual style that matches available assets (2D diagram, kinetic typography, screen recording or physical demo) instead of assuming custom 3D.
+
+## Script and shot timing
+
+1. Draft a timed shot list with columns for: timecode, narration, visible action, on-screen text and source evidence.
+2. Open with the concrete question, demonstrate the mechanism visually in the middle, and land the answer before the final beat. Label illustrative reconstructions explicitly.
+3. Read the script aloud at natural pace and retime shots to the actual recording. Cut secondary facts rather than speeding up narration.
+4. Preserve object scale, lighting and screen direction across cuts so the viewer never loses spatial orientation.
+
+## Review before export
+
+- Check caption timing, line breaks and safe-area clearance on a phone-sized preview.
+- Watch once muted (on-screen text + visuals must convey the answer) and listen once without images.
+- Deliver the script, shot list, source links and outstanding rights or production checks. Distinguish a production plan from a rendered video, and get explicit approval before paid generation or publication.
 
 ## Practice case
 

@@ -6,7 +6,7 @@
 
 # Agent Skills by Bellussi
 
-**60 skills across 7 categories.** Give your coding agent a repeatable way to investigate a bug, design a screen, review data access or pick up unfinished work. Every skill includes a worked example and a failure case you can use to judge the result.
+**54 skills across 7 categories.** Give your coding agent a repeatable way to investigate a bug, design a screen, review data access or pick up unfinished work. Every skill includes a worked example and a failure case you can use to judge the result.
 
 [Install](#install) · [Featured skills](#featured-skills) · [Browse all](#index) · [Find by tag](TAGS.md) · [Contribute](CONTRIBUTING.md)
 
@@ -70,6 +70,14 @@ Pick a workflow by the decision you need to make. Each row links to an exercise 
 - **Build an interface** · [Frontend design](design/frontend-design) → [Angular](development/angular-pro) → [Accessibility](development/accessibility-design-checker) → [Playwright](development/playwright-pro)
 - **Review a release** · [Code review](development/code-review-pro) → [Verification](development/verification-before-completion) → [Release](development/release-pro) → [Changelog](development/changelog-generator)
 - **Publish a tutorial** · [Web research](development/web-research-and-extraction) → [Technical writing](content-and-video/technical-writing) → [Publication checks](content-and-video/publication-verification)
+
+## Sync across your agents
+
+If you use multiple coding agents locally (Claude Code, Codex, Cursor, Copilot, OpenCode, Antigravity), keep this repository as your single source of truth and link only the bundles you need:
+
+```sh
+python scripts/sync_agents.py --bundle ai-agent-ops --target claude --target codex --dry-run
+```
 
 ## Contribute
 
@@ -165,27 +173,21 @@ Expand a category to browse its skills.
 </details>
 
 <details>
-<summary><strong>Career</strong> · 4</summary>
+<summary><strong>Career</strong> · 2</summary>
 
-- [career-coach](career/career-coach/SKILL.md) — Clarify career direction, set goals, and build actionable development plans through structured coaching.
-- [cover-letter-writer](career/cover-letter-writer/SKILL.md) — Write concise, role-specific cover letters that connect the candidate's story to the employer's needs.
 - [portfolio-builder](career/portfolio-builder/SKILL.md) — Design and build a standout professional portfolio with case studies, project curation, and presentation.
 - [technical-interview-prep](career/technical-interview-prep/SKILL.md) — Prepare for coding interviews with DSA patterns, timed practice, and communication coaching.
 
 </details>
 
 <details>
-<summary><strong>Productivity and Knowledge</strong> · 9</summary>
+<summary><strong>Productivity and Knowledge</strong> · 5</summary>
 
-- [calendar-pro](productivity-and-knowledge/calendar-pro/SKILL.md) — Run your calendar like a pro: timeboxing, calendar layering, meeting hygiene, buffer design, and weekly planning rituals. Use when your schedule feels chaotic or your calendar controls you instead of the reverse.
-- [daily-briefing](productivity-and-knowledge/daily-briefing/SKILL.md) — Build a morning briefing ritual: overnight priorities, today's calendar, weather-aware planning, and top 3 focus items as a concise chat summary.
-- [deep-work-planner](productivity-and-knowledge/deep-work-planner/SKILL.md) — Plan and protect deep work: scheduling focus blocks, task selection, shutdown rituals, and measuring depth. Use when important work never gets sustained attention or days fill with shallow tasks.
 - [meeting-notes-ai](productivity-and-knowledge/meeting-notes-ai/SKILL.md) — Use AI for meeting notes — automated summaries, action item extraction, and turning meetings into searchable knowledge.
 - [obsidian-pro](productivity-and-knowledge/obsidian-pro/SKILL.md) — Power-user Obsidian: plugin stack, Dataview queries, Canvas, daily-note workflows, sync, and vault architecture. Use when building a serious markdown-based knowledge system in Obsidian.
 - [prompt-engineer](productivity-and-knowledge/prompt-engineer/SKILL.md) — Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production.
 - [skill-creator](productivity-and-knowledge/skill-creator/SKILL.md) — Design and author high-quality agent skills: scoping, frontmatter, structure, safety review, and validation. Use when creating a new reusable skill from scratch or refining a draft into publishable form.
 - [spreadsheet-analysis](productivity-and-knowledge/spreadsheet-analysis/SKILL.md) — Use when asked to audit a workbook or summarize tabular data with traceable calculations.
-- [weekly-review](productivity-and-knowledge/weekly-review/SKILL.md) — Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.
 
 </details>
 

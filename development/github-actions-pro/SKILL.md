@@ -104,3 +104,5 @@ The failure modes are well known: slow workflows from missing caches, insecure p
 > A deployment job runs on pull requests.
 
 For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Run the [guided exercise](references/lab.md) and use the [worksheet](assets/worksheet.md) to verify the workflow.

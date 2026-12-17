@@ -1,5 +1,8 @@
-# debugging-pro worksheet
+# Debugging worksheet
 
-| Hypothesis | Prediction | Falsifier | Changed variable | Observation | Next decision |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |
+| Step | Observation | Hypothesis | Result |
+| --- | --- | --- | --- |
+| Minimal reproduction | | | |
+| State isolated | | | |
+| Fix applied | | | |
+| Full suite check | | | |
