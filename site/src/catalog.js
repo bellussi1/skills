@@ -40,7 +40,7 @@ export const skills = categories.flatMap(({name:category}) =>
     })
 ).sort((a,b) => a.order - b.order || a.name.localeCompare(b.name));
 
-export const prompt = 'Read ' + guide + ' and recommend up to three skills for this project. Ask me which to install, then verify the installation.';
+export const prompt = 'Read ' + guide + ', inspect this repository, and recommend one starter bundle or up to three skills. Wait for my confirmation before installing, then verify the installation.';
 export function install(name) {
   return 'Install the ' + name + ' skill from ' + repo + ' for this project only. Follow ' + guide + ' and verify the installation.';
 }
