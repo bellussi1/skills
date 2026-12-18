@@ -20,12 +20,23 @@ TARGETS = {
 }
 
 
-def discover_skills():
+def discover_skills(root: Path = ROOT):
     skills = {}
-    for path in ROOT.glob("*/*/SKILL.md"):
+    for path in root.glob("*/*/SKILL.md"):
         if path.parts[-3] not in {".git", ".claude-plugin", "site"}:
             skills[path.parent.name] = path.parent
     return skills
+
+
+def entry_status(src: Path, dst: Path) -> str:
+    if dst.is_symlink():
+        target = dst.resolve() if dst.exists() else None
+        if target is None:
+            return "broken-link"
+        return "linked" if target == src.resolve() else "linked-other"
+    if dst.exists():
+        return "present"
+    return "missing"
 
 
 def link_dir(src: Path, dst: Path, mode: str, dry_run: bool, force: bool) -> str:
@@ -33,11 +44,8 @@ def link_dir(src: Path, dst: Path, mode: str, dry_run: bool, force: bool) -> str
         if not force:
             return "skipped (exists)"
         if not dry_run:
-            if dst.is_symlink() or (os.name == "nt" and dst.is_dir()):
-                try:
-                    dst.unlink()
-                except OSError:
-                    shutil.rmtree(dst)
+            if dst.is_symlink():
+                dst.unlink()
             else:
                 shutil.rmtree(dst)
     if dry_run:
@@ -60,6 +68,30 @@ def link_dir(src: Path, dst: Path, mode: str, dry_run: bool, force: bool) -> str
         raise
 
 
+def prune_target(base: Path, root: Path = ROOT, dry_run: bool = False) -> list[str]:
+    removed = []
+    if not base.is_dir():
+        return removed
+    for entry in base.iterdir():
+        if entry.is_symlink() and not entry.exists():
+            try:
+                raw_target = Path(os.readlink(entry))
+            except OSError:
+                continue
+            if root in raw_target.parents or raw_target == root:
+                if not dry_run:
+                    entry.unlink()
+                removed.append(entry.name)
+    return removed
+
+
+def sync_target(base: Path, selected: dict[str, Path], mode: str, dry_run: bool, force: bool) -> dict[str, str]:
+    results = {}
+    for name in sorted(selected):
+        results[name] = link_dir(selected[name], base / name, mode, dry_run, force)
+    return results
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bundle", action="append", default=[], help="Bundle ID from bundles.json")
@@ -68,31 +100,44 @@ def main():
     parser.add_argument("--target", action="append", choices=sorted(TARGETS), default=[],
                         help="Target agent directory (repeatable, default: agents)")
     parser.add_argument("--mode", choices=["symlink", "copy"], default="symlink")
+    parser.add_argument("--status", action="store_true", help="Show sync status without modifying files")
+    parser.add_argument("--prune", action="store_true", help="Remove broken symlinks pointing into this repo")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true", help="Replace existing target entries")
     args = parser.parse_args()
 
     all_skills = discover_skills()
     bundles = {b["id"]: b["skills"] for b in json.loads((ROOT / "bundles.json").read_text(encoding="utf8"))}
-    selected = set(all_skills) if args.all else set(args.skill)
+    selected_names = set(all_skills) if args.all else set(args.skill)
     for b in args.bundle:
         if b not in bundles:
             raise SystemExit(f"Unknown bundle: {b}. Available: {', '.join(sorted(bundles))}")
-        selected.update(bundles[b])
+        selected_names.update(bundles[b])
 
-    if not selected:
-        raise SystemExit("Select at least one --bundle, --skill, or --all.")
-    unknown = sorted(s for s in selected if s not in all_skills)
+    targets = args.target or ["agents"]
+    if args.prune:
+        for t in targets:
+            pruned = prune_target(TARGETS[t], ROOT, args.dry_run)
+            print(f"[{t}] pruned {len(pruned)} broken link(s)" + (f": {', '.join(pruned)}" if pruned else ""))
+        if not selected_names:
+            return
+
+    if not selected_names:
+        raise SystemExit("Select at least one --bundle, --skill, --all, or --prune.")
+    unknown = sorted(s for s in selected_names if s not in all_skills)
     if unknown:
         raise SystemExit(f"Unknown skills: {', '.join(unknown)}")
 
-    targets = args.target or ["agents"]
+    selected = {name: all_skills[name] for name in selected_names}
     for t in targets:
         base = TARGETS[t]
         print(f"[{t}] -> {base}")
-        for name in sorted(selected):
-            status = link_dir(all_skills[name], base / name, args.mode, args.dry_run, args.force)
-            print(f"  {name}: {status}")
+        if args.status:
+            for name in sorted(selected):
+                print(f"  {name}: {entry_status(selected[name], base / name)}")
+        else:
+            for name, status in sync_target(base, selected, args.mode, args.dry_run, args.force).items():
+                print(f"  {name}: {status}")
 
 
 if __name__ == "__main__":

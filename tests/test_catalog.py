@@ -1,3 +1,4 @@
+import json
 import runpy
 import tempfile
 import unittest
@@ -6,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 catalog = runpy.run_path(str(ROOT / "scripts/catalog.py"))
+sync_agents = runpy.run_path(str(ROOT / "scripts/sync_agents.py"))
 csv_skill = ROOT / "productivity-and-knowledge/spreadsheet-analysis"
 profile = runpy.run_path(str(csv_skill / "scripts/profile_csv.py"))["profile"]
 check = runpy.run_path(str(ROOT / "development/epub-pro/scripts/check_spine.py"))["check"]
@@ -61,3 +63,24 @@ class Checks(unittest.TestCase):
             path.write_text(text, encoding="utf8")
             with self.assertRaisesRegex(ValueError, "Missing linked example"):
                 read(path)
+
+    def test_bundles_and_marketplace(self):
+        bundles = json.loads((ROOT / "bundles.json").read_text(encoding="utf8"))
+        marketplace = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text(encoding="utf8"))
+        self.assertGreaterEqual(len(bundles), 4)
+        self.assertEqual(marketplace["name"], "bellussi-skills")
+        for plugin in marketplace["plugins"]:
+            for rel in plugin["skills"]:
+                self.assertTrue((ROOT / rel / "SKILL.md").is_file(), rel)
+
+    def test_sync_agents_copy_and_status(self):
+        skills = sync_agents["discover_skills"](ROOT)
+        sample = {"token-audit": skills["token-audit"]}
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder)
+            first = sync_agents["sync_target"](target, sample, "copy", False, False)
+            self.assertEqual(first["token-audit"], "copied")
+            self.assertTrue((target / "token-audit/SKILL.md").is_file())
+            self.assertEqual(sync_agents["entry_status"](sample["token-audit"], target / "token-audit"), "present")
+            second = sync_agents["sync_target"](target, sample, "copy", False, False)
+            self.assertEqual(second["token-audit"], "skipped (exists)")

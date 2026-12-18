@@ -20,7 +20,8 @@
       "ui-humanizer",
       "motion-design",
       "accessibility-design-checker",
-      "tailwind-pro"
+      "tailwind-pro",
+      "web-performance"
     ]
   },
   {
@@ -41,6 +42,7 @@
     "summary": "Code review, root-cause debugging, TDD, CI hardening and release notes.",
     "skills": [
       "code-review-pro",
+      "security-review",
       "debugging-pro",
       "test-driven-development",
       "verification-before-completion",

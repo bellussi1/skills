@@ -31,7 +31,8 @@
         "./design/ui-humanizer",
         "./design/motion-design",
         "./development/accessibility-design-checker",
-        "./development/tailwind-pro"
+        "./development/tailwind-pro",
+        "./development/web-performance"
       ]
     },
     {
@@ -54,6 +55,7 @@
       "strict": false,
       "skills": [
         "./development/code-review-pro",
+        "./development/security-review",
         "./development/debugging-pro",
         "./development/test-driven-development",
         "./development/verification-before-completion",
@@ -63,7 +65,7 @@
     },
     {
       "name": "all-skills",
-      "description": "Complete catalog of 54 agent skills.",
+      "description": "Complete catalog of 57 agent skills.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -74,6 +76,7 @@
         "./development/architecture-review",
         "./development/astro-pro",
         "./development/changelog-generator",
+        "./content-and-video/clear-technical-prose",
         "./development/cloudflare-pro",
         "./development/code-review-pro",
         "./ai-and-agents/context-management",
@@ -105,6 +108,7 @@
         "./development/release-pro",
         "./development/rxjs-pro",
         "./development/sass-pro",
+        "./development/security-review",
         "./seo-and-marketing/seo-site-auditor",
         "./productivity-and-knowledge/skill-creator",
         "./productivity-and-knowledge/spreadsheet-analysis",
@@ -119,6 +123,7 @@
         "./development/typescript-pro",
         "./design/ui-humanizer",
         "./development/verification-before-completion",
+        "./development/web-performance",
         "./development/web-research-and-extraction",
         "./development/windows-development"
       ]

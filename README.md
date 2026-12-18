@@ -6,7 +6,7 @@
 
 # Agent Skills by Bellussi
 
-**54 skills across 7 categories.** Give your coding agent a repeatable way to investigate a bug, design a screen, review data access or pick up unfinished work. Every skill includes a worked example and a failure case you can use to judge the result.
+**57 skills across 7 categories.** Give your coding agent a repeatable way to investigate a bug, design a screen, review data access or pick up unfinished work. Every skill includes a worked example and a failure case you can use to judge the result.
 
 [Install](#install) · [Featured skills](#featured-skills) · [Browse all](#index) · [Find by tag](TAGS.md) · [Contribute](CONTRIBUTING.md)
 
@@ -116,7 +116,7 @@ Expand a category to browse its skills.
 </details>
 
 <details>
-<summary><strong>Development</strong> · 32</summary>
+<summary><strong>Development</strong> · 34</summary>
 
 - [accessibility-design-checker](development/accessibility-design-checker/SKILL.md) — Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.
 - [angular-pro](development/angular-pro/SKILL.md) — Build or review Angular features with standalone components, signals and RxJS. Use for route-driven reads, state ownership and request concurrency.
@@ -142,21 +142,24 @@ Expand a category to browse its skills.
 - [release-pro](development/release-pro/SKILL.md) — Run reliable releases: versioning, branching, checklists, staged rollouts, and rollback plans. Use when cutting releases or designing a release process.
 - [rxjs-pro](development/rxjs-pro/SKILL.md) — Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use for event streams, async orchestration, and complex data flows.
 - [sass-pro](development/sass-pro/SKILL.md) — Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when styling with Sass in any project.
+- [security-review](development/security-review/SKILL.md) — Audit web and API code for auth boundaries, injection, XSS, SSRF, secret exposure and missing validation, with minimal regression tests.
 - [supabase-access-review](development/supabase-access-review/SKILL.md) — Review Supabase application boundaries, grants and row-level security. Design regression tests for membership and tenant isolation.
 - [tailwind-pro](development/tailwind-pro/SKILL.md) — Professional Tailwind CSS: utility-first workflow, design tokens, component extraction, and maintainable styling. Use when writing, reviewing, or structuring Tailwind-based UIs.
 - [test-driven-development](development/test-driven-development/SKILL.md) — Implement a behavior change or bug fix through a focused failing test, minimal production edit and clean refactor.
 - [testing-pro](development/testing-pro/SKILL.md) — Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writing tests, designing test suites, or improving testing practice.
 - [typescript-pro](development/typescript-pro/SKILL.md) — Idiomatic TypeScript: strict typing, generics, discriminated unions, project setup, and type-driven design. Use when writing or reviewing TypeScript, or configuring TS projects.
 - [verification-before-completion](development/verification-before-completion/SKILL.md) — Verify that a requested change is genuinely complete, tested and ready to report or merge before claiming success.
+- [web-performance](development/web-performance/SKILL.md) — Diagnose and fix Core Web Vitals (LCP, INP, CLS), bundle bloat, hydration bottlenecks and asset loading with before-and-after measurements.
 - [web-research-and-extraction](development/web-research-and-extraction/SKILL.md) — Gather verifiable facts from live web sources, extract structured data and cite exact URLs and dates without fabricating.
 - [windows-development](development/windows-development/SKILL.md) — Diagnose Windows development and CI failures involving PowerShell, native processes, paths, executable resolution and exit codes.
 
 </details>
 
 <details>
-<summary><strong>Content and Video</strong> · 4</summary>
+<summary><strong>Content and Video</strong> · 5</summary>
 
 - [animated-curiosity-shorts](content-and-video/animated-curiosity-shorts/SKILL.md) — Plan a short animated explainer around one verifiable fact, from narration and shot timing to caption review.
+- [clear-technical-prose](content-and-video/clear-technical-prose/SKILL.md) — Edit engineering docs, READMEs, PR descriptions and technical posts to remove AI clichés, filler and vague claims.
 - [publication-verification](content-and-video/publication-verification/SKILL.md) — Pre-publication verification — revalidate numbers in production and check slot, draft, and approval before citing or publishing.
 - [technical-writing](content-and-video/technical-writing/SKILL.md) — Write clear, accurate technical documentation, guides and API references grounded in verified code, commands and failure modes.
 - [translation-pro](content-and-video/translation-pro/SKILL.md) — Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms.

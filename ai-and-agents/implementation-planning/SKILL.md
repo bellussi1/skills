@@ -36,3 +36,5 @@ For each step, specify:
 For a worked example and a failure to check, see [the review notes](references/example.md).
 
 Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.
+
+Run the [guided exercise](references/lab.md) to test the workflow against a second scenario.

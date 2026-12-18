@@ -89,3 +89,7 @@ checklist for designs: color contrast, typography, touch targets, focus states, 
 > A modal opens but Tab reaches the page behind it.
 
 For a worked example and a failure to check, see [the review notes](references/example.md).
+
+Run the [guided exercise](references/lab.md) to test the workflow against a second scenario.
+
+Use the [worksheet](assets/worksheet.md) to record the results when a structured deliverable is useful.

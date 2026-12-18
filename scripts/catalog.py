@@ -98,6 +98,14 @@ def main():
         missing = [s for s in bundle["skills"] if s not in seen]
         if missing:
             raise ValueError(f"Unknown skills in bundle {bundle['id']}: {missing}")
+        for s in bundle["skills"]:
+            skill_dir = ROOT / seen[s][2:]
+            lab = skill_dir / "references/lab.md"
+            ws = skill_dir / "assets/worksheet.md"
+            if not lab.is_file() or "## Acceptance checks" not in lab.read_text(encoding="utf8"):
+                raise ValueError(f"Bundle skill {s} missing complete references/lab.md")
+            if not ws.is_file():
+                raise ValueError(f"Bundle skill {s} missing assets/worksheet.md")
         plugins.append({
             "name": bundle["id"],
             "description": bundle["summary"],

@@ -1,7 +1,7 @@
 ---
 import '@fontsource-variable/manrope';
 import '@fontsource/ibm-plex-mono/latin-400.css';
-import {repo, skills, bundles, categoryList, prompt, install, installBundle} from '../catalog.js';
+import {repo, skills, bundles, categoryList, prompt, install, installBundle, cliInstall} from '../catalog.js';
 import '../style.css';
 const title = 'Agent Skills by Bellussi';
 const description = 'Copy a prompt to let your AI agent recommend and install skills for your project. Browse the complete open-source collection.';
@@ -61,9 +61,12 @@ const description = 'Copy a prompt to let your AI agent recommend and install sk
     </div>
     <ul class="skills">
       {skills.map(s=><li data-tags={s.tags} data-cat={s.category}>
-        <div><a href={repo+'/tree/main/'+s.folder}>{s.name}</a>
+        <div><div class="skill-head"><a href={repo+'/tree/main/'+s.folder}>{s.name}</a>{s.hasLab && <a class="lab-link" href={repo+'/blob/main/'+s.folder+'/references/lab.md'}>Lab</a>}</div>
         <p>{s.description}</p></div>
-        <button data-copy={install(s.name)} aria-label={'Copy install prompt for '+s.name}>Copy prompt</button>
+        <div class="row-actions">
+          <button data-copy={install(s.name)} aria-label={'Copy install prompt for '+s.name}>Copy prompt</button>
+          <button type="button" class="cli-btn" data-copy-cli={cliInstall(s.name)} aria-label={'Copy CLI command for '+s.name}>Copy CLI</button>
+        </div>
       </li>)}
     </ul>
     <p id="empty" hidden>No matches. Try a different skill name or topic.</p>
@@ -102,17 +105,26 @@ const description = 'Copy a prompt to let your AI agent recommend and install sk
       };
     });
     search.addEventListener('input',filter);
+    document.addEventListener('keydown', e => {
+      if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        const tag = (e.target as HTMLElement)?.tagName;
+        if (tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+          e.preventDefault();
+          search.focus();
+        }
+      }
+    });
     filter();
     more.onclick = () => {
       rows.forEach(row => row.hidden = false);
       more.hidden = true;
       rows[10]?.querySelector('a')?.focus({preventScroll:true});
     };
-    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy]')) {
+    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy], [data-copy-cli]')) {
       const original = button.textContent;
       let restore: number;
       button.onclick = async () => {
-        const text = button.dataset.copy!;
+        const text = button.dataset.copy ?? button.dataset.copyCli!;
         try {
           await navigator.clipboard.writeText(text);
           status.textContent = 'Prompt copied to clipboard.';

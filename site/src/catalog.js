@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 export const repo = 'https://github.com/bellussi1/skills';
@@ -35,13 +35,17 @@ export const skills = categories.flatMap(({name:category}) =>
       const description = JSON.parse(header.match(/^description: (.+)$/m)[1]);
       const tags = header.match(/tags: "([^"]+)"/)[1];
       const order = featured.indexOf('(' + folder + '/SKILL.md)');
-      return [{name,category,folder,description,tags,order:order < 0 ? Infinity : order}];
+      const hasLab = existsSync(resolve(root, folder, 'references/lab.md'));
+      return [{name,category,folder,description,tags,hasLab,order:order < 0 ? Infinity : order}];
     })
 ).sort((a,b) => a.order - b.order || a.name.localeCompare(b.name));
 
 export const prompt = 'Read ' + guide + ' and recommend up to three skills for this project. Ask me which to install, then verify the installation.';
 export function install(name) {
   return 'Install the ' + name + ' skill from ' + repo + ' for this project only. Follow ' + guide + ' and verify the installation.';
+}
+export function cliInstall(name) {
+  return 'npx skills add bellussi1/skills --skill ' + name;
 }
 export function installBundle(bundle) {
   return 'Install the ' + bundle.skills.join(', ') + ' skills from ' + repo + ' for this project only. Follow ' + guide + ' and verify each installation.';
